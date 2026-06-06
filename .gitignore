@@ -22,3 +22,7 @@ Thumbs.db
 
 # Unity Asset Store 工具快取
 Assets/AssetStoreTools*
+
+# 付費插件（需自行購買，請勿上傳）
+Assets/Le\ Tai\'s\ Asset/
+Assets/Le\ Tai\'s\ Asset.meta

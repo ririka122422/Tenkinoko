@@ -1,0 +1,196 @@
+{事件：早上/晴}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_Home
+BGI / SetAnime / FadeIn
+BGI / Show
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+早安啊*男主*！
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+Hina / SetAnime / HorizontalSway
+
+[DIALOG]
+霏那/
+今天也要努力控制天氣！哦！！
+
+
+
+
+
+
+
+
+
+
+
+
+{事件：早上/陰}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_Home_Cloud
+BGI / SetAnime / FadeIn
+BGI / Show
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+早安啊*男主*！
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+今天也要努力控制天氣！哦！！
+
+
+
+
+
+
+
+
+
+
+
+{事件：早上/雨}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_Home_Cloud
+BGI / Show
+Hina / SetImg / Hina_Sleepy
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+啊……早上了啊……早安*男主*……
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+不小心心情低落了……嘿嘿……
+
+
+
+
+
+
+
+
+
+{事件：家裡離開}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+Hina / SetImg / Hina_HomeHi
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+要出門了嗎？路上小心！
+
+
+
+
+{事件：家裡晚餐}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+Hina / SetImg / Hina_Hi
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+ 
+[DIALOG]
+霏那/
+歡迎回家！今天晚餐吃什麼呢？
+ 
+
+
+{事件：家裡晚上}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+Hina / SetImg / Hina_HomeHi
+
+[DIALOG]
+OS/
+到了晚上的休息時間了呢。
+
+[MOVE]
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+現在要做些什麼呢？
+ 
+
+
+
+
+
+{事件：知識學習}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / Hide
+BGI_Transparent
+
+[DIALOG]
+OS/
+學習了一些台北的知識。
+
+[MOVE]
+Hina / SetImg / Hina_HomeHi
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+對這裡更了解了。
+
+
+
+
+{事件：睡覺}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+Hina / SetImg / Hina_HomeSleepy
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+是睡覺的時間了呢！，晚安*男主*
+ 
+

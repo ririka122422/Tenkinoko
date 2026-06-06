@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eda898a4e1530634d934f31b65f745c7, type: 3}
+  m_Name: rain_outside_0
+  m_EditorClassIdentifier: Assembly-CSharp::BGM_SO
+  AudioClip: {fileID: 8300000, guid: e808c79325cfbed4295e45893ab775c9, type: 3}
+  BgmDisplayName: "\u96E8\u5929\u6236\u5916"
+  startTime: 0

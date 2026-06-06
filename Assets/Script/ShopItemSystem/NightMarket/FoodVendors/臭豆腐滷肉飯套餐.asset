@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35b79ae4c9481842a02853c6db458da, type: 3}
+  m_Name: "\u81ED\u8C46\u8150\u6EF7\u8089\u98EF\u5957\u9910"
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: FoodVendors_3
+  itemName: "\u81ED\u8C46\u8150\u6EF7\u8089\u98EF\u5957\u9910 "
+  icon: {fileID: -1032744921, guid: d7cf384bdc2255e4286ed0cb00bee1f0, type: 3}
+  price: 100
+  description: "\u81ED\u8C46\u8150\uFF0C\u5916\u570B\u6CB9\u571F\u4F2F\u7684\u8CA1\u5BCC\u5BC6\u78BC\uFF0C\u53EA\u8981\u5403\u4E86\u4E26\u4E14\u8AAA\u597D\u5403\u5C31\u53EF\u4EE5\u5728\u7DB2\u8DEF\u4E0A\u8CFA\u5230\u4E00\u5806\u81FA\u7063\u4EBA\u7684\u6D41\u91CF\u3002\r\n\u81F3\u65BC\u6EF7\u8089\u98EF\u55CE\uFF0C\u8B93\u6211\u60F3\u5230\u5B54\u5B50\u7684\u67D0\u4F4D\u5F1F\u5B50\u5462......\r\n\u4F60\u8AAA\u90A3\u662F\u8089\u71E5\u98EF\uFF1F\u5357\u90E8\u4EBA\u8ACB\u5B89\u975C\u3002\r\n"
+  itemType: 6
+  limitType: 1
+  maxStock: 1

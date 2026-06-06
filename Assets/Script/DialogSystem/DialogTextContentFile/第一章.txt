@@ -1,0 +1,1317 @@
+{第一章：跌跌撞撞同居日常，開始囉～}
+
+### 1-1
+
+{家裡 / ５／１早上帶回霏那}
+[MOVE]
+Kaoru / Hide
+BGI / SetImg / BGI_Home
+BGI / Show
+Hina / SetImg / Hina_Surprised
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+哇，原來這就是你的家裡面的樣子……
+
+[DIALOG]
+OS/
+我很慶幸我是定時會打掃房間的人，這樣誰隨時出現到我家都可以不必太擔心。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+哇！是床ㄟ！還有好多我沒看過的東西，ㄟㄟㄟ，那、那個黑色長方形的是什麼啊？怎麼上面有照片在動啊？太神奇了吧！
+
+[DIALOG]
+*男主*/
+等一下妳先不要那麼興奮......我先拿東西給妳吃好了......
+
+[DIALOG]
+OS/
+什麼鄉巴佬第一次來到文明世界，難道她們那個世界沒有電視？
+
+[DIALOG]
+OS/
+讓我想到小時候去畢業旅行住飯店的時候，大家也像是霏那一樣那麼興奮。
+
+[DIALOG]
+OS/
+我走向廚房，拿了我預計當明天早餐的奶油麵包，然後將她遞給了霏那。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+哇，是奶油麵包，謝謝*男主*！
+
+[DIALOG]
+OS/
+她迅速撕開包裝，然後將麵包就口，啪嘰啪嘰一下的就把它吃掉，十分之狼吞虎嚥。
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+OS/
+她鼓起兩個腮幫子咀嚼麵包的樣子也太像倉鼠了吧？其實我多的不是室友是寵物嗎？
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+謝謝招待！很好吃！又讓你幫我填飽肚子了！
+
+[DIALOG]
+*男主*/
+那就好，反正之後都會是這樣吧。
+
+[DIALOG]
+OS/
+總不可能要她突然去養活自己吧，太不切實際了。
+
+[DIALOG]
+OS/
+我看一下時間，我的早上的悠閒時間基本已經過了，是該去上班的時候了。
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+*男主*/
+話說，我等一下要出門了，就拜託妳顧家了，妳可以先用浴室，水龍頭拉開就好了，衣服在那邊的衣櫃裡隨便挑一件吧。
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+ㄟ？ㄟ？？？？」
+
+[DIALOG]
+*男主*/
+怎麼了嗎？我要去打工啊，不然妳吃飯的錢要怎麼來？
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+但是......我一個人會很孤單ㄟ......
+
+[DIALOG]
+*男主*/
+......
+
+[DIALOG]
+OS/
+失去主人就生活無法自理的小狗嗎？
+
+[DIALOG]
+*男主*/
+......妳可以看那個黑色長方形的東西，它叫做電視，有蠻多有趣的東西可以看。
+
+[DIALOG]
+OS/
+我拿起遙控器，跟她說明電視的操作方式，然後順手將頻道轉至隨便一臺卡通。
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+喔？？這是什麼東西啊？？那隻貓咪的頭扁掉了ㄟ？
+
+[DIALOG]
+OS/
+她一瞬間被卡通節目吸引住注意力，正如我預料的一樣。
+
+[DIALOG]
+OS/
+嘛，畢竟是小孩。
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+*男主*/
+然後食物都在那一邊，那個白色的櫃子是冰箱，裡面也有一點東西，啊基本上看得到的都可以吃......
+
+[DIALOG]
+OS/
+突然想到，其他餅乾應該還好，但冰箱的隔夜菜和泡麵可能她不會處理，我還是先把它們藏起來好了，怕她吃壞肚子。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+好的好的！沒有問題！哈哈哈！
+
+[DIALOG]
+OS/
+她就這樣看起了電視，然後被電視逗得狂笑，還真是不知道該說什麼。
+
+[DIALOG]
+OS/
+真是讓人擔心啊......
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+*男主*/
+妳一個人待在家沒問題吧……
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+嗯嗯嗯！應該沒有問題的！打工加油加油！在那之前我會好好等你的！
+
+[DIALOG]
+*男主*/
+唉，好吧，就先這樣姑且相信妳吧……
+
+[DIALOG]
+OS/
+我其實希望她做一點家事，但是看她這樣涉世未深的樣子說不定會變得越幫越忙......我回家之後再教她好了。
+
+[DIALOG]
+*男主*/
+那就先這樣吧，晚上等我回來我們再來討論其他事情吧。
+
+[MOVE]
+Hina / Hide
+
+[DIALOG]
+OS/
+我走向玄關，有點無奈的開啟了家門，畢竟她顧著看電視，應該是沒什麼餘裕來管我。
+
+[DIALOG]
+霏那/
+啊，等一下等一下*男主*！
+
+[DIALOG]
+*男主*/
+......怎麼了？
+
+[DIALOG]
+OS/
+她突然叫住正要離去的我。
+
+[DIALOG]
+OS/
+大概又是想提什麼要求吧？不會說什麼晚餐想吃豪華料理？
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+Hina / Show
+
+[DIALOG]
+霏那/
+啊，沒什麼，只是想到有東西要跟你說。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+*男主*，一路順風！
+
+[DIALOG]
+*男主*/
+……嗯，我出門了。
+
+[MOVE]
+Hina / Hide
+
+[DIALOG]
+OS/
+一聲問候，讓我突然感覺有些溫暖，不知道為什麼。
+
+[DIALOG]
+*男主*/
+果然是寵物吧……
+
+[DIALOG]
+OS/
+我用霏那聽不到的聲音自言自語，隨後離開了家門。
+
+### 1-2
+
+{家裡 / ５／１晚餐}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 晴天室內 / 1.0
+BGI / SetImg / BGI_Home_Night_LightOn
+BGI / Show
+
+[DIALOG]
+*男主*/
+呦，我回來囉。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+啊，歡迎回來！
+
+[DIALOG]
+OS/
+不知道是不是我的錯覺，她的呆毛好像在晃動，像是在搖尾巴歡迎我回家一樣。
+
+[DIALOG]
+OS/
+而且她怎麼挑了一件那麼寬鬆的衣服穿？看起來露出度也太高了吧？
+
+[DIALOG]
+*男主*/
+有吃東西了嗎？我有買便當回來。
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+霏那/
+中午有吃餅乾喔！啊我想說晚上等你回來一起吃，這樣比較開心嘛。
+
+[DIALOG]
+OS/
+雖然這理由挺有點童言童語，但是感覺意外的貼心。
+
+[MOVE]
+Hina / SetImg / Hina_XD
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+吶吶，所以是什麼便當？豬排嗎？還是牛排？該不會是最近很紅的那個脆皮燒肉吧？
+
+[DIALOG]
+OS/
+她從哪裡得來的這些資訊，電視嗎？
+
+[DIALOG]
+*男主*/
+……都不是，是很普通的排骨便當。
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+啊……也可以啦！有得吃就好了嘛，嗯嗯。
+
+[DIALOG]
+OS/
+她的表情一瞬間閃過一絲失落，像極了沒有糖吃的小朋友。
+
+[DIALOG]
+OS/
+喜怒哀樂都寫在臉上呢……雖然某方面來說還挺吵雜的，但這樣相處其實也輕鬆很多。
+
+[DIALOG]
+OS/
+好像不只是寫在臉上，甚至是寫在天空上面。
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+*男主*/
+好啦，先來吃飯吧，吃完我們討論一下之後住在一起的規劃。
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+嗯嗯！我去拿餐具！我今天已經把你家參觀過了！我現在是專業的嚮導喔！
+
+[DIALOG]
+OS/
+我家也不過這點鼻屎大小，而且這是我家需要什麼嚮導啦？
+
+### 1-3
+
+{家裡 / ５／１夜晚}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 晴天室內 / 1.0
+BGI / SetImg / BGI_Home_Night_LightOn
+BGI / Show
+Hina / SetImg / Hina_Normal
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+*男主*/
+好，目前就先這樣，有什麼問題嗎？
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+是是！*男主*！我有一個問題！
+
+[DIALOG]
+*男主*/
+嗯，妳請說
+
+[MOVE]
+Hina / SetImg / Hina_Doubtful
+
+[DIALOG]
+霏那/
+那個家事的部分，具體來說是什麼啊？
+
+[DIALOG]
+*男主*/
+主要就是掃地拖地，還有摺衣服之類的，應該很簡單吧？難道妳沒有做過嗎？
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+ㄟ……我們那邊的世界……好像沒有這種事情餒……
+
+[DIALOG]
+*男主*/
+那妳在心虛什麼？
+
+[DIALOG]
+OS/
+眼神都飄到其他的地方了，該不會是在逃避做家事吧？
+
+[DIALOG]
+*男主*/
+沒關係，不會的地方我可以教妳，反正我不再家的地方，這些事情就拜託妳了，畢竟妳要吃飯對吧？
+
+[MOVE]
+Hina / SetImg / Hina_Cry
+
+[DIALOG]
+霏那/
+*男主*好過分……居然要我一個弱女子勞動來討飯吃……該不會……我沒有做好的話……
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+（扮演*男主*露出霸道總裁的表情）喂，霏那，為什麼地板上有餅乾屑呢？
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+那個……我……不……不知道。
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+（扮演*男主*）喔？是哪一張小嘴有破洞呢？（提起我的下巴）
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+等……等一下……我……還沒有刷牙……
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+（扮演*男主*）好壞的小嘴巴，就讓我，來把它填滿吧？（將臉靠近）
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+啊！那……那個……我……
+
+[MOVE]
+Hina / SetImg / Hina_Mad
+Hina / SetAnime / Jump2
+
+[DIALOG]
+霏那/
+啊～～不行不行～～*男主*太鬼畜了！下流！變態！女性公敵！
+
+[DIALOG]
+*男主*/
+妳在發什麼神經？我可沒有說到這種地步！我看起來像是這樣的人嗎？
+
+[DIALOG]
+OS/
+她的腦迴路到底是怎麼運作的啊……在那邊上演什麼小戲碼？
+
+[DIALOG]
+OS/
+而且要我對她出手什麼的……
+
+[DIALOG]
+*男主*/
+脫下！讓我看看！
+
+[DIALOG]
+OS/
+確實啦……她的五官確實很可愛，身材雖然有些貧瘠，但是感覺很輕巧骨感也挺有魅力的，膚色也相當白皙……
+
+[DIALOG]
+OS/
+不是，幹，我一個心上人的在這邊妄想什麼啦？居然對一個不明生物發情？
+
+[DIALOG]
+OS/
+我不禁抓起了我的頭髮。
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+*男主*怎麼了？該不會是要我幫你洗頭……然後要我赤裸著上半身……
+
+[DIALOG]
+*男主*/
+好了，給我停下來，我不會要你做那些事情，總之家事的事情就這麼說定了！
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+好……
+
+[DIALOG]
+OS/
+看來以後都會是這樣吵鬧的情境啊……
+
+### 1-4
+
+{家裡 / ５／１深夜}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 晴天室內 / 1.0
+BGI / SetImg / BGI_Home_Night_LightOff
+
+[DIALOG]
+*男主*/
+……
+
+[MOVE]
+Hina / SetImg / Hina_Doubtful
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+…………總覺得有點？
+
+[DIALOG]
+*男主*/
+……有點什麼？害羞嗎？
+
+[DIALOG]
+OS/
+在經歷了剛才跌跌撞撞的晚上時段後，迎來了該入睡的深夜。
+
+[DIALOG]
+OS/
+我們剛才討論了一下睡覺的方式，畢竟我只有一張床，這個問題麻煩還挺不小的。
+
+[DIALOG]
+OS/
+雖然我挺自願跑去睡地板的，但被霏那百般地阻止，說是本來床就該給主人什麼的，然後說她睡地板沒關係，因為這幾天已經在外面地板睡習慣了。
+
+[DIALOG]
+OS/
+但我又不可能那麼狠心，在幾番拉扯之下，就變成了我們同床背對彼此的樣子。
+
+[DIALOG]
+OS/
+算了，這床本來也是雙人床，就先這樣吧，反正不要讓小薰知道就好，雖然我們根本還沒在一起。
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+那也有一點……主要是覺得很不真實吧……
+
+[DIALOG]
+*男主*/
+哪方面？
+
+[DIALOG]
+霏那/
+嗯……各種方面吧……因為我前一天還在外面找雜草吃，然後現在在這裡，在前幾天根本沒有辦法想像。
+
+[DIALOG]
+*男主*/
+是嗎，不過是妳纏著我就是了。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+也是呢，今後還要麻煩你了喔！嘿嘿～
+
+[DIALOG]
+*男主*/
+現在我就覺得很麻煩了。
+
+[DIALOG]
+OS/
+越來越可以懂養寵物的人的困擾。
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+啊咧？這種時候不應該是說這種話吧，應該要說『啊我不覺得麻煩你也幫了很多忙』之類的嗎？
+
+[DIALOG]
+OS/
+不，妳現在還什麼都沒幫上吧，除了讓今天天氣好轉以外，但那也是我給她避風港的功勞吧？
+
+[DIALOG]
+*男主*/
+對對對……你高興就好……
+
+[DIALOG]
+OS/
+這句話是真的，照她說的天氣操縱模式，那她高興了天氣應該就不會不好了。
+
+[DIALOG]
+*男主*/
+今後天氣，可以的話就拜託妳了喔。
+
+[MOVE]
+Hina / SetImg / Hina_EyesClosed
+
+[DIALOG]
+霏那/
+嗯！雖然我還沒有掌握這個能力，但我會努力的！謝謝*男主*那麼溫柔的包容我！
+
+[DIALOG]
+OS/
+其實我並不是那麼溫柔的人，我很清楚。
+
+[DIALOG]
+OS/
+今天要不是為了控制天氣，為了和小薰的發展，我可能根本不會理會霏那，可以說我的出發點利益關係佔了挺大一部份。
+
+[DIALOG]
+OS/
+但是今天被她如此感謝，我也覺得好像有什麼地方感覺挺充實的。
+
+[DIALOG]
+OS/
+就先這樣吧……明天還要上班呢……現在伙食費也變吃緊了……可能之後要節制花費一點。
+
+[MOVE]
+Hina / SetImg / Hina_Sleepy
+
+[DIALOG]
+霏那/
+*男主*，晚安！
+
+[DIALOG]
+*男主*/
+嗯。
+
+[MOVE]
+Hina / Hide
+
+[DIALOG]
+OS/
+簡短回應後，我便被睡魔襲去。
+
+### 1-5
+
+{校園 / ５／４早上}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 晴天校內 / 1.0
+BGI / SetImg / BGI_Class
+BGI / Show
+
+[DIALOG]
+OS/
+同居後的第一個上學日早晨，也是繼上禮拜第一天把霏那帶回家後，又一次讓她看家。
+
+[DIALOG]
+OS/
+經過這幾天，她應該可以過得很好吧，我該告訴她的事情都講了，也有交代她一些事情去做。
+
+[DIALOG]
+OS/
+而且今天是晴天，她的心情應該不錯。
+
+[DIALOG]
+OS/
+……不過她那個兩光的樣子還是令人擔憂啊……
+
+[DIALOG]
+柏翰/
+ㄟ幹！這幾天居然有放晴了耶？不是才說會下到月底嗎？
+
+[DIALOG]
+佳瑋/
+真的ㄟ！那小薰是不是願意去旅遊了？
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Normal
+Kaoru / SetPos / 5
+Kaoru / Show
+
+[DIALOG]
+薰/
+我從來都沒有不去啊，只要天氣是好的我就會去，不過也不知道能不能持續到那時候，而且現在還是梅雨季。
+
+[DIALOG]
+OS/
+而我們小團體又再次討論起了天氣，與上次不同的是，從上禮拜我與霏那相遇起，到現在天氣都算正常，即使有下雨，也不像之前那樣持續超級久。
+
+[DIALOG]
+依敏/
+ㄟ*男主*怎麼看起來一點都不意外啊？
+
+[DIALOG]
+*男主*/
+蛤？什麼？我嗎？
+
+[DIALOG]
+依敏/
+啊……該不會！
+
+[DIALOG]
+OS/
+……
+
+[DIALOG]
+OS/
+靠北，難道這傢伙知道什麼嗎？
+
+[DIALOG]
+OS/
+喔對，王依敏這傢伙好像住離我家很近，該不會那天霏那在我公寓門口前哭然後下雨的情景被她看到了？
+
+[DIALOG]
+依敏/
+你真的跑去掛晴天娃娃？然後你覺得生效了？然後覺得這一切是你的功勞？
+
+[DIALOG]
+*男主*/
+…………
+
+[DIALOG]
+靜雯/
+哈哈哈，也太有那個畫面了吧？
+
+[DIALOG]
+*男主*/
+幹，我還沒有到那麼幼稚好嗎？
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Doubtful
+
+[DIALOG]
+薰/
+但你上禮拜有提過這個來著……
+
+[DIALOG]
+*男主*/
+沒有沒有，那個是玩笑啦，玩笑。
+
+[DIALOG]
+OS/
+……果然是我多慮了，至少霏那的存在還沒有人知道，真是太好了。
+
+[DIALOG]
+依敏/
+不過這幾天天氣倒是變動的很頻繁ㄟ？我昨天中午出門還是雨天，結果下午突然超級大放晴？
+
+[DIALOG]
+佳瑋/
+對啊，我從機廳出來之後也發現沒雨了，真的有點神奇。
+
+[DIALOG]
+*男主*/
+……
+
+[DIALOG]
+OS/
+我想想看這幾天發生了什麼。
+
+[MOVE]
+Kaoru / Hide
+### 切換回憶：兩天前的下午
+BGI / SetImg / BGI_Home
+SwichBgm / 晴天室內0 / 1.0
+Hina / SetImg / Hina_Sleepy
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+OS/
+＊兩天前的下午＊
+
+[DIALOG]
+霏那/
+呼喵……我吃不下了……ㄟ嘿嘿……
+
+[DIALOG]
+*男主*/
+妳他媽給我起來！已經下午兩點了！不要在賴床了！
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+啊！啊！？什麼？世界末日了嗎？啊我的蛋糕怎麼不見了？
+
+[DIALOG]
+*男主*/
+…………霏那小朋友，請問我昨天跟妳說什麼？
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+啊……對…對不起啦！我不是故意要看電視看到那麼晚的！
+
+[DIALOG]
+OS/
+被我斥責的霏那連滾帶爬的跳下了床，然後迅速的拿起掃把開始在家裡揮來揮去。
+
+[MOVE]
+SwichBgm / 雨天室內0 / 1.0
+
+[DIALOG]
+OS/
+晴天的天空瞬間下起了雨。
+
+[DIALOG]
+OS/
+而霏那一整天都沒講什麼話，一直露出有點自責的表情。
+ 
+[MOVE]
+### 切換回憶：一天前的下午
+Hina / SetImg / Hina_Cry
+
+[DIALOG]
+OS/
+（一天前的下午）
+
+[DIALOG]
+霏那/
+我昨天真的很對不起……
+
+[DIALOG]
+OS/
+戶外的雨一直下，霏那的心情從昨天低落到現在。
+
+[DIALOG]
+OS/
+應該照理說她會開開心心的看電視，但她感覺愧疚到電視都不太敢打開了。
+
+[DIALOG]
+OS/
+偏偏能用心情操縱天氣的，是情緒最敏感的那類人嗎。
+
+[DIALOG]
+*男主*/
+好啦好啦……妳不要難過了……
+
+[DIALOG]
+霏那/
+但是……你會討厭我吧……
+
+[DIALOG]
+OS/
+……還真是棘手啊
+
+[DIALOG]
+*男主*/
+對了，妳過來一下。
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+好……
+
+[DIALOG]
+*男主*/
+這是電腦，我教你怎麼操作，她有很多功能，或許可以幫妳蠻多的，也比看電視來的有意義一點。
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+霏那/
+什麼什麼，我看看……
+
+[DIALOG]
+OS/
+於是我教會了她打字、上網查資料、打遊戲之類的。
+
+[DIALOG]
+OS/
+其實霏那的學習能力還算不錯，只不過前提好像是要她有興趣的事物上。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+SwichBgm / 晴天室內0 / 1.0
+
+[DIALOG]
+霏那/
+哈哈哈，我很厲害對吧，對不對啊*男主*。
+
+[DIALOG]
+*男主*/
+……啊對對對，妳高興就好。
+
+[DIALOG]
+OS/
+跑去玩一些單機遊戲的她情緒突然變得高漲起來，結果天氣就放晴了。
+ 
+[MOVE]
+Hina / Hide
+### 回到現在
+BGI / SetImg / BGI_Class
+SwichBgm / 晴天校內0 / 1.0
+Kaoru / SetImg / Kaoru_Normal
+Kaoru / SetPos / 5
+Kaoru / Show
+
+[DIALOG]
+OS/
+＊回到現在＊
+
+[DIALOG]
+*男主*/
+哈哈……可能是我把晴天娃娃亂放吧……
+
+[DIALOG]
+OS/
+像是要遮掩知道真相的內心一樣，我突然心虛地亂回答，不過看起來他們沒什麼反應。
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Disgusted
+
+[DIALOG]
+薰/
+雖然能看到太陽還蠻開心的啦，不過這個樣子天氣變來變去最麻煩了……下雨完之後出太陽真的會悶到像是在蒸鍋裡面……
+
+[DIALOG]
+依敏/
+對啊，這個樣子也不會讓我想出門……
+
+[DIALOG]
+OS/
+……我很抱歉，好像是我造成的。
+
+[DIALOG]
+佳瑋/
+只要是為了打MyMy，就沒有可以阻擋我的……
+
+[DIALOG]
+*男主*/
+啊，老師好像來了！
+
+[DIALOG]
+佳瑋/
+喔幹對不起我回座位。
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Happy
+Kaoru / SetAnime / Jump1
+
+[DIALOG]
+薰/
+Nice！中斷的好啊*男主*
+
+[DIALOG]
+OS/
+坐在我身後的小薰突然用手掌對著我的肩膀一頓輸出，之後向我比了一個大拇指，像是在誇讚我一樣的，讓我瞬間挺害羞的。
+
+[DIALOG]
+OS/
+沒辦法嘛，誰叫我喜歡她。
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Normal
+
+[DIALOG]
+OS/
+老師其實根本還沒來，但我這舉動也讓梁佳瑋意識到時間，一瞬間他不敢在輕舉妄動。
+
+[MOVE]
+Kaoru / Hide
+
+[DIALOG]
+OS/
+老師也隨之走進教室，就開始了今天無聊的課程。
+
+### 1-6
+
+{校外 / ５／４下午}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 晴天戶外 / 1.0
+BGI / SetImg / BGI_School
+
+[DIALOG]
+佳瑋/
+ㄟ，你們今天要不要去哪裡逛逛？
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Disgusted
+Kaoru / SetPos / 5
+Kaoru / Show
+
+[DIALOG]
+薰/
+機廳我不奉陪喔。
+
+[DIALOG]
+*男主*/
+啊抱歉……我有其他事情得做，今天可能就不去了
+
+[DIALOG]
+柏翰/
+蛤？為什麼？難得放晴ㄟ？有什麼比朋友出遊還重要的嗎？
+
+[DIALOG]
+OS/
+幹，對啊，難得的放晴日啊，好想跟小薰一起出去玩啊啊啊啊！
+
+[DIALOG]
+OS/
+但是我如果不幫霏那準備晚餐的話，她感覺又會心情變差突然下起雨，這樣感覺又會讓小薰變得不開心……
+
+[DIALOG]
+OS/
+早知道先幫她準備微波食品就好了，她都會用微波爐了ㄟ？
+
+[DIALOG]
+OS/
+而且霏那一個人在家……說實在她那麼敏感的人我也覺得應該關照一下她。
+
+[DIALOG]
+*男主*/
+那個……老家的事情啦，所以我必須去解決。
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Normal
+
+[DIALOG]
+靜雯/
+喔好吧，那騎車回家注意安全喔。
+
+[DIALOG]
+*男主*/
+抱歉了各位，先走囉。
+
+[DIALOG]
+佳瑋/
+你不在還有誰能陪我打MyMy啊……
+
+[MOVE]
+Kaoru / Hide
+
+[DIALOG]
+OS/
+為了不讓他們多產生懷疑，我趕緊逃離了教室，然後跑去牽我的摩托車。
+
+[DIALOG]
+OS/
+啊啊啊啊，果然帶霏那回家超級麻煩的啊啊啊啊啊！我難得和小薰相處的時光啊！
+
+[DIALOG]
+OS/
+但沒有霏那也不會有這個晴天就是了……算了吧……
+
+[DIALOG]
+OS/
+…………
+
+[DIALOG]
+OS/
+……
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Doubtful
+Kaoru / SetPos / 5
+Kaoru / Show
+
+[DIALOG]
+薰/
+…………
+
+[DIALOG]
+薰/
+老家有事情？一定還有別的理由吧……
+
+### 1-7
+
+{家裡 / ５月４日夜晚}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 晴天室內 / 1.0
+BGI / SetImg / BGI_Home
+
+[DIALOG]
+OS/
+＊夜晚時段前＊
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+啊，*男主*，歡迎回家！
+
+[DIALOG]
+OS/
+正打開家門時，便聽到霏那充滿元氣的聲音。
+
+[DIALOG]
+OS/
+難以想像這樣的她前幾天哭得唏哩花啦的求我收留她，這一切還是挺不可思議。
+
+[DIALOG]
+OS/
+走進了玄關，霏那正面向著大門的方向坐著，我們也隨之四目相交，看來她似乎在大門前等候我的歸來。
+
+[DIALOG]
+OS/
+這一系列場景頓時有種陌生感，但過不久大概就會變成習慣了吧。
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+霏那/
+要先洗澡呢？還是先吃飯呢？還是先吃……
+
+[DIALOG]
+*男主*/
+先吃飯吧，我買了晚餐回來了。
+
+[DIALOG]
+OS/
+我選擇無視了她意義不明的迎賓儀式。
+
+[DIALOG]
+OS/
+我奇怪的瀏覽紀錄和遊戲都有隱藏起來吧？奇怪，到底是跟誰學的？
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+哇！是珍奶！我在電視上看到一直很想試的說，太好了！我肚子都快餓扁了……不是！*男主*你也太無情了吧！我演練這句話很久的說……
+
+[DIALOG]
+*男主*/
+你該不會整天在家就做了這個？
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+當……當然不是啊！我還有看電視，然後睡了一下午覺，上了一下網，喔還有還有！我還看了一下窗戶外面有沒有鳥！
+
+[DIALOG]
+OS/
+這句話似乎已經間接表示她什麼都沒有做。
+
+[DIALOG]
+*男主*/
+那個......我交代你的家事呢？
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+喔那個啊……當然有做啊！你看一下家裡，有沒有感覺有什麼不一樣嗎？
+
+[DIALOG]
+OS/
+我順應她的話望向四周，仔細端詳房間的每個角落，看起來都跟我出門時沒有什麼太大的區別。
+
+[DIALOG]
+*男主*/
+嗯......有哪裡不一樣嗎？
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+霏那/
+*男主*你也真是的！就由我來告訴你吧！你看原本出門前亂糟糟的床，因為我超～級認真地摺棉被，結果變得超級整齊了！
+
+[DIALOG]
+OS/
+看來她做家事只持續到我出門後沒多久。
+
+[DIALOG]
+OS/
+她自信地挺起胸膛，將手朝著她身後的床鋪比劃去，但映入我眼簾的確與他的描述大相逕庭。
+
+[DIALOG]
+*男主*/
+但......它看起來完全不像摺好的樣子......
+
+[MOVE]
+Hina / SetImg / Hina_Doubtful
+
+[DIALOG]
+霏那/
+怎麼可能，我看看……啊咧……
+
+[DIALOG]
+OS/
+她轉頭望向床鋪的瞬間，像是被電到一樣，錯愕地全身抖動了一下。
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+我明明記得我有摺……啊！糟了！
+
+[DIALOG]
+*男主*/
+什麼糟了？
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+我睡完午覺忘記摺回去了......
+
+[DIALOG]
+*男主*/
+…………
+
+[DIALOG]
+OS/
+這傢伙連摺個棉被都……所以等於說，她當了整天的米蟲？
+
+[MOVE]
+SwichBgm / 雨天室內0 / 1.0
+Hina / SetImg / Hina_Cry
+
+[DIALOG]
+霏那/
+拜託不要拋棄我！嗚嗚嗚，我什麼都願意做的！
+
+[DIALOG]
+OS/
+窗外的景色瞬間被低落下的雨絲籠罩，緊接著而來的是嘩啦啦的雨聲，這暴雨隨著霏那的緊張的情緒來的又快又急。
+
+[DIALOG]
+OS/
+她原本自信的神情蕩然無存，表情瞬間垮下，像是知道自己不小心做錯事情的小狗一樣。
+
+[DIALOG]
+OS/
+……這樣我也不忍心責備就是了，而且責備也不會有什麼好事，畢竟天氣是受她的心情影響的。
+
+[DIALOG]
+OS/
+等一下，小薰他們是不是還在外面玩？
+
+[DIALOG]
+OS/
+結果還是下雨了，啊啊啊啊啊啊，早知道就跟他們一起去了啊啊啊！
+
+[DIALOG]
+霏那/
+嗚嗚嗚嗚，對不起……嗚嗚嗚嗚嗚。
+
+[DIALOG]
+OS/
+………
+
+[DIALOG]
+OS/
+霏那加劇的不安情緒吸走了我的注意力，讓我原本想要表現的悔恨感被壓抑住，畢竟如果又刺激到她可能不太好。
+
+[DIALOG]
+OS/
+算了，某方面她也不容易吧。
+
+[DIALOG]
+*男主*/
+好啦，沒事，先來吃飯吧，有什麼吃飽再說吧……
+
+[DIALOG]
+霏那/
+是……
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+OS/
+隨後，我們從玄關移動到了客廳，一邊吃著晚餐，一邊聆聽著這女孩駕馭不了的情緒在窗外低落著。
+
+[DIALOG]
+OS/
+看來要真的能穩定天氣還有很長的一段路要走呢……不如以後拜託她更簡單一點的任務吧……
+
+[DIALOG]
+OS/
+意外的是，在喝到珍奶之後雨居然變小了，這就是食物的魔力嗎？

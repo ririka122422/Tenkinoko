@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35b79ae4c9481842a02853c6db458da, type: 3}
+  m_Name: "QQ\u634F\u634F\u597D\u559D\u5230\u54A9\u5657\u8336"
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: DrinkStore_1
+  itemName: "\uFF31\uFF31\u310B\u311F\u310B\u311F\u597D\u559D\u5230\u54A9\u5657\u8336"
+  icon: {fileID: 970675520, guid: 4e2d62998706634428d7fbadc5cfaee8, type: 3}
+  price: 70
+  description: "\u300C\u8B1B\u51FA\u4F86\u3002\u300D\r\n\u81FA\u7063\u4E4B\u5149\uFF0C\u6C38\u9060\u4E0D\u6557\u7D93\u5178\uFF0C\u9EC3\u91D1\u6BD4\u4F8B\u6700\u597D\u559D\uFF08\u6B63\u5E38\u751C\u6B63\u5E38\u51B0\uFF09\r\n"
+  itemType: 7
+  limitType: 0
+  maxStock: 1
+  cookingDifficulty: 0
+  foodEffects:
+  - effectType: 2
+    value: 0
+    endingType: 0
+  - effectType: 0
+    value: 5
+    endingType: 0

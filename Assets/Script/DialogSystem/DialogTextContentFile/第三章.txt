@@ -1,0 +1,1254 @@
+### 3-1
+
+{家裡 / ５／８下午時段後}
+[MOVE]
+SwitchBgm / 晴天室內1 / 1.0
+BGI / SetImg / BGI_Home
+Hina / Hide
+Kaoru / Hide
+BGI / Show
+Title / FullScreenTitle / FadeIn / 第三章：放假當然是要出去玩啊！
+Delay / 2
+Title / FullScreenTitle / FadeOut / 第三章：放假當然是要出去玩啊！
+Delay / 2
+Title / BaseTitle / SlideIn / 家裡
+DialogTextPad / Show
+
+[DIALOG]
+OS/
+啊……打工兩天終於結束了，好累。
+
+[DIALOG]
+OS/
+不過一個禮拜只有兩天，爸媽給我的支助也挺多的，雖然十五號才會拿到，但至少還算撐得過去。
+
+[DIALOG]
+OS/
+自從有了寵物要養，感覺好像多了一點責任感呢……
+
+[DIALOG]
+OS/
+雖然才剛過一個禮拜，不過算了，也挺充實的，霏那也沒有說真的給我造成什麼大麻煩。
+
+[DIALOG]
+OS/
+話說，好像又迎來假日了，她好像從來我家那一刻開始都沒有外出過……
+
+[DIALOG]
+OS/
+雖然我沒有明確禁止，但是我也沒給她鑰匙就是了，
+
+[DIALOG]
+OS/
+反正小薰平常假日基本上也都是要去打工，不如問霏那要不要出去玩好了，帶她去看看這個世界也好。
+
+[DIALOG]
+OS/
+這種天氣少女呼吸不到正統的天空應該也會缺少能量吧，嗯，我想的還真是非常有道理，而且我人真好還會帶她去玩。
+
+### 3-2
+
+{家裡 / ５／８晚上養成前}
+[MOVE]
+SwitchBgm / 霏那養成 / 1.0
+BGI / SetImg / BGI_Home
+BGI / Show
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「啊！你明天放假啊！太好了！有人可以陪我玩了！」
+
+[DIALOG]
+*男主*/
+「對啊，妳有什麼想一起玩的嗎？像桌遊或紙牌？」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「誰要玩那無聊的東西啊？當然是來絕命雙排啊，我今天花了一整天把黑熊聯盟打到鑽石ㄟ！」
+
+[DIALOG]
+*男主*/
+「蛤？比我歷史牌位還高……」
+
+[DIALOG]
+OS/
+這個人是怪物吧？她前幾天甚至還沒看過任何３Ｃ產品，短短經過一個禮拜已經可以上黑熊聯盟的鑽石……
+
+[DIALOG]
+OS/
+喔，畢竟她會操控天氣，那可能真的是怪物吧。
+
+[MOVE]
+Hina / SetImg / Hina_XD
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「哼哼哼～你可以多崇拜我一點沒關係喔～」
+
+[DIALOG]
+*男主*/
+「真是的……點一點勤勞技能到做家事上面啊……」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「哈哈！那個怎麼能一樣呢？我已經準備好明年加入韓國戰隊衝擊第一座世界冠軍了！」
+
+[DIALOG]
+*男主*/
+「妳呀……」
+
+[DIALOG]
+OS/
+好啦，撇開那天啥都沒做以外，他這幾天的家事完成度其實頗高的，也算是已經不太需要讓我擔心的程度。
+
+[DIALOG]
+OS/
+而且她適應得挺快的，甚至可以打遊戲之類的，甚至連「絕命雙排」這種網路詞彙也講得出來，大概花了不少時間在活網吧。
+
+[DIALOG]
+OS/
+雖然說有時候還是會有點怠惰吧……不過算了，她現在開心比什麼都重要。
+
+[DIALOG]
+*男主*/
+「喔對話說……」
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+「啊……沒有啦我開玩笑的，我會好好做家事啦，不要把我趕出去……」
+
+[DIALOG]
+*男主*/
+「我什麼都還沒說ㄟ？不要那麼緊張啦！」
+
+[DIALOG]
+OS/
+我給人的感覺那麼嚴格嗎？她是不是覺得順著話題我會噴她啥都沒做吧？
+
+[DIALOG]
+*男主*/
+「明天要不要出去……」
+
+[MOVE]
+Hina / SetImg / Hina_Cry
+
+[DIALOG]
+霏那/
+「你果然想把我趕出去嗎？？？」
+
+[DIALOG]
+*男主*/
+「妳給我聽人話啊，再這樣一直說趕趕趕的小心我扁妳喔！」
+
+[DIALOG]
+霏那/
+「對不起啦……」
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「想去想去！想去看看這個世界！」
+
+[DIALOG]
+*男主*/
+「喔，那就好，我以為妳已經變成宅女的形狀了呢。」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「我也很喜歡在家裡喔！但是我也好幾天沒出門了，再不出去頭上都要長香菇了呢！再說我可是陽光少女，怎麼可能是宅女呢？」
+
+[DIALOG]
+OS/
+讓我想到我們剛見面的場景，白色香菇，嗯，蠻好笑的。
+
+[DIALOG]
+OS/
+而且陽光少女嗎……現在我只覺得他是雨女，等哪天她心情可以穩定之後搞不好就變成陽角了。
+
+[DIALOG]
+*男主*/
+「那你有什麼想去的地方嗎？比較親近自然的？還是可以逛街買東西的？」
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「逛街逛街！我想去西門町！」
+
+[DIALOG]
+OS/
+喔，居然已經有目的地了嗎？而且還是那麼經典不敗的地方。
+
+[DIALOG]
+*男主*/
+「好啊，西門是蠻好的地方，交通也很方便，還有一堆不同種類的東西可以逛。」
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+霏那/
+「真的嗎？你要帶我去西門町嗎？太好了！最喜歡*男主*了！」
+
+[DIALOG]
+*男主*/
+「沒那麼誇張吧……」
+
+[MOVE]
+Hina / SetAnime / Jump2
+
+[DIALOG]
+OS/
+她開始原地蹦蹦跳跳的，看起來超像是遠足前一天興奮到睡不著的小學生。
+
+[DIALOG]
+*男主*/
+「不過明天的天氣不知道怎麼樣……」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「哼哼哼～*男主*是不是忘記了我是誰？」
+
+[DIALOG]
+*男主*/
+「痾……白色香菇？」
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+「沒有錯！吾乃可以操縱天氣的美少女，霏那是也！天氣什麼的，可以說是完全不需要擔心的，哇哈哈！」
+
+[DIALOG]
+OS/
+我以為她會吐槽一下香菇的部分，看來是完全沒在聽我說話。
+
+[DIALOG]
+*男主*/
+「不過天氣不是依照妳的情緒來操縱嗎？我們出去不排除妳突然失控吧？」
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+霏那/
+「對啊！不過這幾天我有一個新的發現喔！」
+
+[DIALOG]
+*男主*/
+「喔真的假的，趕緊說來聽聽！」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「我想想喔，要怎麼說明呢？啊對了！就是聚集能量，讓大腦瘋狂的強制想著一些美好的事情，就會好像心裡有一個鐵牆一樣的！可以把情緒壓著，應該可以讓我一整天不會影響到天氣！」
+
+[DIALOG]
+*男主*/
+「喔喔，好像很厲害！」
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「哼哼～所以我只要先讓自己開心，讓天氣放晴，然後把這個鐵牆打開，天氣不就整天都放晴了？我是天才對不對！可以多誇誇我喔！」
+
+[DIALOG]
+*男主*/
+「哇，那麼厲害嗎？太天才了吧？」
+
+[DIALOG]
+OS/
+她趾高氣昂的抬起了頭，連帶著呆毛也翹的很高，真是個很容易滿足的生物呢。
+
+[DIALOG]
+OS/
+而且居然短時間內就悟得了這麼厲害的技能？看來我太小看她的學習能力了。
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+「但是有個小問題……」
+
+[DIALOG]
+*男主*/
+「怎麼了？」
+
+[DIALOG]
+霏那/
+「這個做法有點像是把用很多能量把狀態憋著，用完之後我會覺得有點累，感覺太多次可能憋太多讓負擔很大……」
+
+[DIALOG]
+*男主*/
+「啊，果然是有副作用的嗎。」
+
+[DIALOG]
+霏那/
+「對啊！感覺能力目前只能先這樣，就先將就一下吧！」
+
+[DIALOG]
+OS/
+雖然我聽不太懂那股能量，不過看起來這目前不是個好方法，但還是一個可行的方法，等哪天她掌握更完整的能力，說不定操控天氣就跟摘香菇一樣容易了。
+
+[DIALOG]
+OS/
+到時候我也可以讓和小薰的旅行……
+
+[MOVE]
+Hina / SetImg / Hina_Doubtful
+
+[DIALOG]
+霏那/
+「而且說實話我還沒用過！所以我也不知道效果怎麼樣！」
+
+[DIALOG]
+*男主*/
+「幹！那妳前面說的都算什麼？該不會到最後根本什麼都改變不了？」
+
+[DIALOG]
+OS/
+虧我還那麼期待，結果連試營運都沒有過，這樣感覺隨時都會翻車啊。
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+霏那/
+「ㄟ……應該不會吧？我總有一種感覺就是這辦法行得通。」
+
+[DIALOG]
+*男主*/
+「……感覺派的嗎？」
+
+[DIALOG]
+OS/
+算了，這傢伙能讓情緒改變天氣已經是奇蹟了，這方法就留給明天來驗證好了。
+
+[DIALOG]
+*男主*/
+「好吧，姑且相信妳好了，那明天為了可以開心地逛街，天氣的部分就拜託妳囉。」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「好的！沒有問題！包在我身上！我會努力的！」
+
+[DIALOG]
+OS/
+她用了地點了點頭。
+
+[DIALOG]
+*男主*/
+「好啦，那今天要早點睡喔，不要給我半夜偷偷打黑熊聯盟！」
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump2
+
+[DIALOG]
+霏那/
+「怎麼可能睡得著嘛！耶耶耶～去西門町～和*男主*一起出去玩～買東西～」
+
+[DIALOG]
+OS/
+她再次蹦蹦跳跳，不過這次是在家裡到處跑，果然是遠足前的小學生吧，要人誇獎她這點也挺小學生的。
+
+[DIALOG]
+OS/
+不過看這傢伙那麼開心，說不定明天不用這個能力也會整天都是晴天。
+
+[DIALOG]
+*男主*/
+「話說回來，妳去西門有想逛什麼嗎？」
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+霏那/
+「那當然想逛漫畫店啦！大家都說西門可是二次元聖地耶！我超想要買可奈的周邊！只透過螢幕看已經滿足不了我了！」
+
+[DIALOG]
+*男主*/
+「……啊還不是宅女行程？」
+
+[DIALOG]
+OS/
+就這樣，因為這傢伙廚了我們學校傳說中的小前輩，於是我們決定了第一次出去玩就在西門町了。
+ 
+### 3-3
+
+{家裡 / ５／９早上養成前}
+[MOVE]
+SwitchBgm / 雨天室內 / 1.0
+BGI / SetImg / BGI_Home
+BGI / Show
+Hina / SetImg / Hina_Cry
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+*男主*/
+「……啊怎麼還沒出門就先下雨了？」
+
+[DIALOG]
+霏那/
+「……嗚嗚嗚，昨天黑熊聯盟五連跪，我好不甘心啊，最後一場明明可以贏的！為什麼最後的團戰那個火鳥還敢下來……」
+
+[DIALOG]
+*男主*/
+「就叫妳不要半夜偷打黑熊聯盟了……」
+
+[DIALOG]
+OS/
+居然被區區一個遊戲搞成這樣，是已經分不清遊戲和現實了嗎？
+
+[DIALOG]
+OS/
+……好吧，我之前打遊戲的時候好像也是，沒辦法嘛，畢竟總是會有幾個路人隊友打的菜又愛問候別人老媽。
+
+[DIALOG]
+*男主*/
+「好啦，不要哭了，別忘了我們今天要去哪裡？」
+
+[DIALOG]
+霏那/
+「嗚嗚……西……西門町……」
+
+[DIALOG]
+*男主*/
+「對啊，那就整理好心情吧，下雨出門可是很麻煩的喔。」
+
+[DIALOG]
+霏那/
+「但……我從鑽石掉到白金了……」
+
+[DIALOG]
+*男主*/
+「好啦，今天一定會很開心的，妳不是要買白可奈的周邊嗎？」
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+「嗚嗚……但我怕花了你很多錢……」
+
+[DIALOG]
+OS/
+這倒是，還挺有自知之明的嘛。
+
+[DIALOG]
+OS/
+不過她住進我家也不全是壞處就是了，家事也開始做了，雖然天氣的部分還是有點像在玩股票，希望會漲起來。
+
+[DIALOG]
+*男主*/
+「沒事啦，我有在打工，想要的東西就說吧，不要想太多。」
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+霏那/
+「真的？」
+
+[DIALOG]
+*男主*/
+「真的啦！」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「嗯！一言為定！說謊會天打雷劈喔！」
+
+[MOVE]
+SwichBgm / 晴天室內0 / 1.0
+
+[DIALOG]
+OS/
+窗外傳來的雨聲突然驟停，昏暗的天空也因為重新露面的陽光而再次變得明亮。
+
+[DIALOG]
+OS/
+天打雷劈啊……說不定她還真的做得到……
+
+[DIALOG]
+OS/
+算了，至少她很容易開心，這也算是個好處理的點吧。
+
+[DIALOG]
+*男主*/
+「那麼，跟昨天說好的一樣，就請妳聚集能量讓今天都是晴天囉。」
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「哈哈哈！在你講之前，我已經把能量展開，已經讓今天的天氣受到我的庇護了！」
+
+[DIALOG]
+*男主*/
+「好快？我看妳什麼都沒做啊？」
+
+[DIALOG]
+OS/
+我以為她聚集能量會需要抱著頭之類的，結果是一瞬間的事情？
+
+[DIALOG]
+OS/
+而且看起來什麼都沒有改變……這方法真的奏效嗎？
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「當然！我霏那可是默默強大的人！哈哈哈！」
+
+[DIALOG]
+*男主*/
+「……我以後還是禁止妳上網好了。」
+
+[MOVE]
+Hina / SetImg / Hina_Cry
+
+[DIALOG]
+霏那/
+「等一下！不可以啦！那是我的生命ㄟ……嗚嗚嗚……」
+
+[DIALOG]
+OS/
+她突然抱著我的腿，然後求情的哭了起來，這傢伙前幾天還在流浪現在就給我科技依賴？
+
+[DIALOG]
+OS/
+唉……那熟悉的雨聲……
+
+[DIALOG]
+OS/
+……居然沒有？
+
+[DIALOG]
+OS/
+我看了看窗外，跟剛才放晴的樣子別無二致。
+
+[DIALOG]
+*男主*/
+「ㄟㄟㄟ！成功了耶？」
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+「嗚……什麼成功……」
+
+[DIALOG]
+*男主*/
+「妳昨天說的方法啊！鐵牆什麼鬼的！讓天氣不會受影響啥的！」
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+霏那/
+「嗚嗚……ㄟ？真的耶？」
+
+[DIALOG]
+OS/
+她看完窗外之後，似乎是覺得自己派上用場了，一掃剛才的陰霾。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「我果然是天才對吧！對吧！」
+
+[DIALOG]
+*男主*/
+「啊對對對，妳最棒了！」
+
+[MOVE]
+Hina / SetImg / Hina_Doubtful
+
+[DIALOG]
+霏那/
+「啊！你好敷衍！我看出來了！」
+
+[DIALOG]
+*男主*/
+「不過話說，妳現在有覺得累之類的嗎？」
+
+[DIALOG]
+OS/
+畢竟她昨天才說過，她沒用過這能力，感覺用了會讓自己有點負擔，這點讓我挺擔心的。
+
+[DIALOG]
+OS/
+嗯，她身子不可以垮掉，我還有求於她，對。
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+「嗯……感覺胸口有一點疲勞……但問題應該不大，畢竟今天一定會很開心的！」
+
+[DIALOG]
+*男主*/
+「對啊，畢竟開心可以治癒身心。」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「不是，你這笨笨！只要開心就不會有把情緒壓不壓的問題啦！大概吧？」
+
+[DIALOG]
+OS/
+……還真是高高在上呢，明明也是個笨蛋。
+
+[DIALOG]
+*男主*/
+「……對不起啊我是笨笨……我要先走了……」
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+「等一下啦對不起嘛……啊……胸口又悶悶的……」
+
+[DIALOG]
+*男主*/
+「還真是副作用挺大的能力啊……」
+
+[DIALOG]
+霏那/
+「我也這樣覺得……」
+
+[DIALOG]
+OS/
+以後還是非必要少用這個能力好了，以免加大對霏那的負擔。
+ 
+### 3-4
+
+{西門 / ５／９早上}
+[MOVE]
+SwitchBgm / 晴天出遊0 / 1.0
+BGI / SetImg / BGI_Xinyi
+BGI / Show
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「哇！到處都是人！好熱鬧！如果我那天在這裡迷路是不是就會有人一直投餵我了呢？」
+
+[DIALOG]
+OS/
+老實說我覺得應該很少人會理會在街邊乞討的人，尤其是臺北，不過人多也比較有機會就是了。
+
+[DIALOG]
+OS/
+而且她又是個女孩子，長得又還算可愛。
+
+[DIALOG]
+*男主*/
+「……現在覺得有把妳帶回家太好了……」
+
+[DIALOG]
+OS/
+突然想到她可能會被一些怪人拐回家，就不知覺得起了雞皮疙瘩。
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+霏那/
+「嗯！我也覺得是*男主*太好了……」
+
+[DIALOG]
+*男主*/
+「……」
+
+[DIALOG]
+OS/
+她笑得十分燦爛，就跟藍天的晴空萬里一樣，十分耀眼，這股正能量感覺真的有辦法感染全世界的人。
+
+[DIALOG]
+OS/
+這種時候不要那麼坦率啊……會讓我有誤會啊。
+
+[DIALOG]
+OS/
+不過她現在能開心的在我旁邊走著，也讓我覺得做出那個決定或許還挺值得的。
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「快啊慢烏龜！我們要去看可奈前輩的周邊啊！」
+
+[DIALOG]
+*男主*/
+「好了啦？妳的尊重呢？這是對衣食父母的態度嗎？」
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+「哼哼～我會這樣說是因為可奈前輩也很喜歡烏龜喔！」
+
+[DIALOG]
+*男主*/
+「妳滿腦子只有白可奈嗎？」
+
+[DIALOG]
+OS/
+我就不該期待這小王八羔子的……
+ 
+{漫畫店 / ５／９早上}
+[MOVE]
+SwitchBgm / 晴天室內 / 1.0
+BGI / SetImg / BGI_ShopingStreet
+BGI / Show
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+*男主*/
+「如何，有找到想要的東西嗎？」
+
+[DIALOG]
+霏那/
+「嗯嗯！你看這個！可奈前輩的大掛畫！」
+
+[DIALOG]
+OS/
+居然是海報嗎，我以為以她的性格會選擇娃娃之類的東西呢……
+
+[DIALOG]
+OS/
+不過話說回來……
+
+[DIALOG]
+*男主*/
+「妳掛畫要掛哪裡？冰箱上？還是門……」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「當然是牆ㄅ……」
+
+[DIALOG]
+*男主*/
+「我不會讓你掛在牆上的喔。」
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+「ㄟ！！！為什麼？可奈前輩隨時都能陪著我們不覺得很棒嗎？」
+
+[DIALOG]
+*男主*/
+「……我比較喜歡不要太多裝飾的環境」
+
+[DIALOG]
+OS/
+雖然我也挺喜歡白可奈的，但只要家裡掛了這個，感覺會瞬間提升宅味好幾個等級……我的面子不允許我這樣……
+
+[DIALOG]
+OS/
+我不想變成梁佳瑋啊，會被小薰冷眼看待的啊……
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+
+[DIALOG]
+霏那/
+「但，這張海報真的很好看！就想像她是一個守護神的掛畫嘛！」
+
+[DIALOG]
+*男主*/
+「妳到底對掛畫有什麼執著……」
+
+[DIALOG]
+霏那/
+「因為……她很可愛……」
+
+[DIALOG]
+*男主*/
+「…………」
+
+[DIALOG]
+OS/
+不過是一個印刷品，真有那麼大的魅力嗎？
+
+[DIALOG]
+OS/
+霏那拿著那張掛畫，而那畫的正面也就是白可奈的正臉，她這樣對我眨眼一笑……
+
+[DIALOG]
+OS/
+這種東西……絕對稱不上是可愛！我的原則可不會輕易的……
+
+[DIALOG]
+白可奈/
+「（盯…………）」
+
+[DIALOG]
+*男主*/
+「……」
+
+[DIALOG]
+OS/
+幹，超可愛的，這是什麼生物，我們學校真的有這個人嗎？
+
+[MOVE]
+Hina / SetImg / Hina_Cry
+
+[DIALOG]
+霏那/
+「好吧……那我放回去……」
+
+[DIALOG]
+*男主*/
+「等一下……仔細想想……好像也沒什麼不好……」
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+「ㄟ？真的真的？怎麼突然改變心意了？果然你也覺得很可愛對吧！」
+
+[DIALOG]
+*男主*/
+「吵死了，那只是給妳今天辛苦穩定天氣的獎勵而已啦！」
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+霏那/
+「啊！害羞了嗎？害羞了對吧！這就是漫畫裡面的傲嬌對吧！」
+
+[DIALOG]
+OS/
+不要老是學這些有的沒的，這傢伙也適應這些次文化適應得太好了吧？
+
+[DIALOG]
+*男主*/
+「我去結帳了！」
+
+[DIALOG]
+OS/
+掩蓋害羞似的，我一手把那個掛畫抓走，頭也不看霏那的朝著櫃檯走去。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+「等一下啦～我想要和前輩培養一下感情。」
+
+[DIALOG]
+*男主*/
+「這只是一張畫而已ㄟ？」
+
+[DIALOG]
+OS/
+到底在發什麼神經啊，這也是那能力的副作用嗎？還是她原本就那麼瘋癲？我好像第一次看到她就以為她有嗑藥來著？
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「所謂的愛呢，是可以跨越次元的！」
+
+[DIALOG]
+*男主*/
+「………」
+
+[MOVE]
+Hina / Hide
+BGI / SetImg / BGI_Sky
+
+[DIALOG]
+*男主*/
+「哪來的宅砲啊啊啊啊啊啊！」
+ 
+
+### 3-5
+
+{巷子 / ５／９下午}
+[MOVE]
+SwitchBgm / 晴天出遊 / 1.0
+BGI / SetImg / BGI_Alley
+BGI / Show
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「啊，今天逛了好多東西，好開心好開心～」
+
+[DIALOG]
+OS/
+我們逛了幾家賣宅宅周邊的店，霏那買了一些漫畫，以及那個最顯眼的掛畫。
+
+[DIALOG]
+OS/
+然後中午帶霏那體驗了一次在外吃飯，吃完之後居然還有閒工夫逛漫畫店，而且每家都停留挺久的……
+
+[DIALOG]
+OS/
+我可能小看她的宅成分了，不會下次就說要去女僕咖啡廳什麼的吧？
+
+[DIALOG]
+*男主*/
+「啊，今天挺累的呢……」
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+霏那/
+「嗯……我也有點想回家打遊戲了～」
+
+[DIALOG]
+*男主*/
+「明明自稱陽光少女，卻那麼宅……」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「哼哼哼～興趣和行動可是兩回事喔！」
+
+[DIALOG]
+OS/
+聽不懂她在說什麼，反正她高興就好。
+
+[DIALOG]
+*男主*/
+「今天真的沒下雨呢……妳的狀況ｏｋ嗎？」
+
+[DIALOG]
+OS/
+畢竟她也說過這作法可能會給她身體負擔，我還是得關心一下她。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+「嗯！沒有問題！因為今天很開心嘛！」
+
+[DIALOG]
+OS/
+真是無憂無慮啊，要是她能一直這樣就好了。
+
+[DIALOG]
+OS/
+不，還是替我慮一下好了，不然我她這樣我行我素已經夠折磨人了。
+
+[MOVE]
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+霏那/
+「說起來，我一直想問*男主*一件事。」
+
+[DIALOG]
+*男主*/
+「嗯？怎麼了嗎？」
+
+[DIALOG]
+OS/
+難得看她那麼正經地問問題呢……
+
+[DIALOG]
+霏那/
+「你很討厭下雨天嗎？」
+
+[DIALOG]
+*男主*/
+「沒有喔，雖然有點麻煩但不會到很討厭。」
+
+[DIALOG]
+霏那/
+「那就是，為什麼會想可以改變天氣呢？」
+
+[DIALOG]
+*男主*/
+「喔……說起來我還沒跟妳說過啊……」
+
+[DIALOG]
+OS/
+也是，我們好像也才認識一個禮拜，她不知道我的事情挺正常的，反正現在也變成這樣了，既然她會在意那跟她說說也無妨。
+
+[DIALOG]
+霏那/
+「所以是為什麼啊？」
+
+[DIALOG]
+*男主*/
+「我有一個喜歡的女生。」
+
+[DIALOG]
+霏那/
+「嗯！」
+
+[MOVE]
+Hina / SetImg / Hina_Doubtful
+
+[DIALOG]
+霏那/
+「嗯？」
+
+[MOVE]
+Hina / SetImg / Hina_Surprised
+
+[DIALOG]
+霏那/
+「ㄟ？？？？？？？？？？？？？？？？？」
+
+[DIALOG]
+霏那/
+「你居然會有喜歡的？」
+
+[DIALOG]
+*男主*/
+「這個反應也太失禮了吧？我看起來那麼像沒感情的人類嗎？」
+
+[DIALOG]
+OS/
+我仔細想想我對霏那做的事，應該都還蠻有感情的吧……吧。
+
+[MOVE]
+Hina / SetImg / Hina_XD
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「不是，只是我很驚訝！真的很驚訝！我很好奇！」
+
+[DIALOG]
+*男主*/
+「好……我會把跟天氣的關聯跟妳說……」
+
+[DIALOG]
+霏那/
+「不是，那個無所謂了！插播戀愛話題優先！這可是戀愛話題ㄟ！沒有一個女生可以抗拒的了戀愛話題吧！」
+
+[DIALOG]
+*男主*/
+「好好好……我跟妳說妳冷靜點……」
+
+[DIALOG]
+OS/
+她的反應是我前所未見的激動，沒想到她會如此好奇，這樣也好，至少她聽起來也不會感到無聊。
+ 
+[MOVE]
+BGI / SetAnime / FadeOut
+Delay / 1.0
+BGI / SetAnime / FadeIn
+Hina / SetImg / Hina_Normal
+
+[DIALOG]
+*男主*/
+「差不多是這樣，所以我想操控天氣。」
+
+[DIALOG]
+霏那/
+「喔喔，想不到你也有浪漫的一面呢……」
+
+[DIALOG]
+OS/
+我把小薰討厭雨天以及下雨就足不出戶這點告訴了霏那，告白的預訂也說了，霏那全程都全神貫注地聽著，真的是十分之感興趣。
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+霏那/
+「哎呀，真是青春呢，少年～」
+
+[DIALOG]
+*男主*/
+「不要用這種老神在在的語氣虧我，妳是什麼成年人嗎？」
+
+[DIALOG]
+霏那/
+「哈哈哈，因為我真的沒有想到你有這樣一面嘛～」
+
+[DIALOG]
+OS/
+……真是的，早知道不講了，她那種恥笑方式，只會讓我一個人在那邊乾害羞。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+「不過呢，感覺你真的很喜歡她呢。」
+
+[DIALOG]
+*男主*/
+「……怎麼說？」
+
+[DIALOG]
+霏那/
+「畢竟你為了她想改變天氣嘛～還為此收留了我。」
+
+[DIALOG]
+*男主*/
+「……對啦我就很喜歡她不行嗎？」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「這樣很好啊！畢竟也因為她我才有地方住嘛！」
+
+[DIALOG]
+*男主*/
+「是啊，你要多感謝她啊，畢竟是我愛的人……」
+
+[DIALOG]
+OS/
+講完這句話的我突然覺得害羞，撇過了頭，逃避了霏那的表情追蹤。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「別這樣嘛～喜歡一個人我覺得很好喔！我現在超級想要幫助你的！瞬間那個幹勁就起來了！」
+
+[DIALOG]
+OS/
+轉眼間，她就擋在我正面了，似乎是不想錯過我的任何一個表情。
+
+[DIALOG]
+*男主*/
+「妳維持妳的步調就好吧，我沒怎麼嫌棄妳就是了！」
+
+[MOVE]
+Hina / SetImg / Hina_Confident
+
+[DIALOG]
+霏那/
+「哈哈！沒可能，現在的我已經從原本的霏那，因為吸取了青春元素，進化成了霏那究級體了！」
+
+[DIALOG]
+*男主*/
+「呵，中二小鬼。」
+
+[DIALOG]
+OS/
+我無奈地對著霏那的亂七八糟言論回應。
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+
+[DIALOG]
+霏那/
+「不管怎麼樣，我都會支持你的！」
+
+[DIALOG]
+*男主*/
+「嗯……謝謝你喔。」
+
+[DIALOG]
+OS/
+其實聽她這樣講我放心許多，我不想讓她覺得我在過度利用她，雖然我們本來就是互助的關係，但我求於她背後的原因能被接受甚至支持，那對我們的關係或許會比較好。
+
+[MOVE]
+Hina / SetImg / Hina_XD
+
+[DIALOG]
+霏那/
+「不過，像你這樣傲嬌的個性，在三次元好像不太吃香喔，你應該要在坦率一點！這樣也會帥一點！怎麼樣？這個諧音雙關！」
+
+[DIALOG]
+*男主*/
+「……」
+
+[DIALOG]
+霏那/
+「哼哼～傲嬌？」
+
+[DIALOG]
+*男主*/
+「…………」
+
+[MOVE]
+Hina / Hide
+BGI / SetImg / BGI_Sky
+
+[DIALOG]
+*男主*/
+「爛死了！而且我才沒有傲嬌！」

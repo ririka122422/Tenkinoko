@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1eb51a13c71b584d9d38f013bb344c7, type: 3}
+  m_Name: DifficultyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CRH_DifficultyConfig
+  levels:
+  - levelName: Easy
+    goalDistance: 30
+    terrainFilter: 0
+    carMinSpeed: 2
+    carMaxSpeed: 3.5
+    carMinInterval: 2.5
+    carMaxInterval: 4.5
+    carMaxActive: 3
+    logMinSpeed: 1.5
+    logMaxSpeed: 2.5
+    logMinInterval: 1.5
+    logMaxInterval: 3
+    logMaxActive: 10
+    waterDeathDelay: 0.5
+  - levelName: Normal
+    goalDistance: 50
+    terrainFilter: 0
+    carMinSpeed: 3
+    carMaxSpeed: 5
+    carMinInterval: 1.8
+    carMaxInterval: 3.5
+    carMaxActive: 5
+    logMinSpeed: 2
+    logMaxSpeed: 3.5
+    logMinInterval: 1.2
+    logMaxInterval: 2.5
+    logMaxActive: 6
+    waterDeathDelay: 0.3
+  - levelName: Hard
+    goalDistance: 80
+    terrainFilter: 0
+    carMinSpeed: 4.5
+    carMaxSpeed: 7
+    carMinInterval: 1.2
+    carMaxInterval: 2.5
+    carMaxActive: 6
+    logMinSpeed: 3
+    logMaxSpeed: 5
+    logMinInterval: 0.8
+    logMaxInterval: 3
+    logMaxActive: 4
+    waterDeathDelay: 0.1
+  - levelName: Expert
+    goalDistance: 100
+    terrainFilter: 0
+    carMinSpeed: 6
+    carMaxSpeed: 9
+    carMinInterval: 0.8
+    carMaxInterval: 1.5
+    carMaxActive: 6
+    logMinSpeed: 4
+    logMaxSpeed: 6.5
+    logMinInterval: 0.6
+    logMaxInterval: 1.2
+    logMaxActive: 3
+    waterDeathDelay: 0.05
+  - levelName: Hell
+    goalDistance: 84
+    terrainFilter: 1
+    carMinSpeed: 6
+    carMaxSpeed: 9
+    carMinInterval: 1
+    carMaxInterval: 1.7
+    carMaxActive: 10
+    logMinSpeed: 4
+    logMaxSpeed: 8
+    logMinInterval: 1
+    logMaxInterval: 4
+    logMaxActive: 10
+    waterDeathDelay: 0.1
+  - levelName: Hell2
+    goalDistance: 84
+    terrainFilter: 2
+    carMinSpeed: 6
+    carMaxSpeed: 9
+    carMinInterval: 1
+    carMaxInterval: 3
+    carMaxActive: 10
+    logMinSpeed: 4
+    logMaxSpeed: 8
+    logMinInterval: 1
+    logMaxInterval: 4
+    logMaxActive: 10
+    waterDeathDelay: 0

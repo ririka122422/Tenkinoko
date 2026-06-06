@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35b79ae4c9481842a02853c6db458da, type: 3}
+  m_Name: "\u767D\u53EF\u5948\u6843\u76AE\u7D68\u62B1\u6795"
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: ACG_2
+  itemName: "\u767D\u53EF\u5948\u6843\u76AE\u7D68\u62B1\u6795"
+  icon: {fileID: -1977539455, guid: ae2df4b40abc95d4f8019f2a4f8cd1da, type: 3}
+  price: 1200
+  description: "\u9019\u662F\u5565\u5440\u4E5F\u592A\u53EF\u611B\u4E86\u5427\u55DA\u55DA\u55DA\u55DA\u55DA\uFF0C\u597D\u60F3\u8981\u8CB7\u5341\u500B\u5E36\u56DE\u5BB6\uFF01\u7136\u5F8C\u665A\u4E0A\u7761\u89BA\u7684\u6642\u5019\u7DCA\u7DCA\u62B1\u8457\u7761\uFF0C\u55DA\u55DA\u55DA\u5C0F\u4E0D\u9EDE\u524D\u8F29\u4E5F\u592A\u53EF\u611B\u4E86\u5427\uFF5E\r\n\u300C\u5582\uFF01\u4E0D\u8981\u628A\u6211\u7576\u5C0F\u4E0D\u9EDE\uFF01\u543E\u8F29\u53EF\u662F\u524D\u8F29\u554A\u3001\u524D\u8F29\uFF01\u300D\r\n\u8CBC\u5FC3\u5C0F\u63D0\u9192\uFF1A\u672C\u7522\u54C1\u662F\u68C9\u8CEA\u586B\u5145\u7269\uFF0C\u4F46\u4E0D\u8CA0\u8CAC\u586B\u5145\u4F60\u7684\u5B64\u55AE\u3002\r\n"
+  itemType: 1
+  limitType: 2
+  maxStock: 1

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bf9b4d4a67fee24fb391a5fe2e29401, type: 3}
+  m_Name: DialogSO_260325
+  m_EditorClassIdentifier: Assembly-CSharp::DialogSO
+  MainStory:
+    Prologue: {fileID: 4900000, guid: ed43588ad56eeb84193a17850396af11, type: 3}
+    Chapter1: {fileID: 0}
+    Chapter2: {fileID: 0}
+    Chapter3: {fileID: 0}
+    Chapter4: {fileID: 0}
+    Chapter5: {fileID: 0}
+    Chapter6: {fileID: 0}
+    Chapter7: {fileID: 0}
+    Chapter8: {fileID: 0}
+    Hina_BeforeBadEnd: {fileID: 0}
+    Kaoru_BeforeBadEnd: {fileID: 0}
+    Hina_Chapter1: {fileID: 0}
+    Hina_Chapter2: {fileID: 4900000, guid: 788dae67904516044b957d3aaab9a45a, type: 3}
+    Hina_Chapter3: {fileID: 0}
+    Hina_Chapter4: {fileID: 0}
+    Hina_Chapter5: {fileID: 0}
+    Hina_Chapter6: {fileID: 0}
+    Hina_TrueEnd: {fileID: 0}
+    Hina_TrueEnd_After: {fileID: 0}
+    Hina_BadEnd: {fileID: 0}
+    Hina_HideEnd: {fileID: 0}
+    Kaoru_Chapter1: {fileID: 0}
+    Kaoru_Chapter2: {fileID: 0}
+    Kaoru_Chapter3: {fileID: 0}
+    Kaoru_Chapter4: {fileID: 0}
+    Kaoru_BadEnd: {fileID: 0}
+    Kaoru_GoodEnd: {fileID: 0}
+  LocationEventDialog:
+    HinaEventDialogs: {fileID: 4900000, guid: 861b6da756b019748bc019e2124eca83, type: 3}
+    HomeEventDialogs: {fileID: 4900000, guid: 460b5d15a6986d9468cf1388099b0163, type: 3}
+    SchoolEventDialogs: {fileID: 4900000, guid: 5c5473c0658097d41a6f138ebf2dd8d3, type: 3}
+    WorkPlaceEventDialogs: {fileID: 4900000, guid: 43745fc983070604aa148697e9f01cab, type: 3}
+    ShoppingStreetEventDialogs: {fileID: 4900000, guid: ebd3a9a362b5fcb4daa9be10c4d6a9b1, type: 3}
+    NightMarketEventDialogs: {fileID: 0}

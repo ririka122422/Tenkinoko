@@ -1,0 +1,132 @@
+==================================================
+        視覺小說素材清單 (編劇專用完整版)
+==================================================
+
+【角色立繪 - 霏那 (Hina)】
+Hina_Normal         // 正常
+Hina_Happy          // 開心
+Hina_Mad            // 生氣
+Hina_Cry            // 哭哭
+Hina_Confident      // 自信
+Hina_Doubtful       // 疑惑
+Hina_Surprised      // 驚訝
+Hina_Worried        // 憂愁
+Hina_EyesClosed     // 平靜閉眼
+Hina_XD             // XD
+Hina_Sleepy         // 睡眼惺忪
+
+Hina_HomeNormal         // 正常
+Hina_HomeHappy          // 開心
+Hina_HomeMad            // 生氣
+Hina_HomeCry            // 哭哭
+Hina_HomeConfident      // 自信
+Hina_HomeDoubtful       // 疑惑
+Hina_HomeSurprised      // 驚訝
+Hina_HomeWorried        // 憂愁
+Hina_HomeEyesClosed     // 平靜閉眼
+Hina_HomeXD             // XD
+Hina_HomeSleepy         // 睡眼惺忪
+
+【角色立繪 - 小薰 (Kaoru)】
+Kaoru_Normal        // 正常
+Kaoru_Happy         // 開心
+Kaoru_Disgusted     // 嫌棄
+Kaoru_Angry         // 生氣
+Kaoru_Confident     // 自信
+Kaoru_Doubtful      // 疑惑
+Kaoru_MadCry        // 氣哭
+Kaoru_EyesClosed    // 平靜閉眼
+Kaoru_ForcedSmile   // 苦笑
+
+【遊戲 CG】
+CG1                 // ＣＧ１：初次相遇(序章)
+CG2                 // ＣＧ２：校園小圈圈(序章)
+CG_Kaoru_Before_BE  // 勇闖禁區
+CG_HinaChangeWeather       // 霏那祈願
+CG_OnBedHina_Morning_Happy // 睡覺霏那(早上/開心)
+CG_OnBedHina_Morning_Angry // 睡覺霏那(早上/生氣)
+CG_OnBedHina_Morning_Sleep // 睡覺霏那(早上/熟睡)
+CG_OnBedHina_Night_Happy   // 睡覺霏那(晚上/開心)
+CG_OnBedHina_Night_Angry   // 睡覺霏那(晚上/生氣)
+CG_OnBedHina_Night_Sleep   // 睡覺霏那(晚上/熟睡)
+
+【場景 - 住家環境】
+BGI_Home_Sunny           // 家裡 (晴天)
+BGI_Home_Cloud           // 家裡 (陰天)
+BGI_Home_Rain            // 家裡 (下雨)
+BGI_Home_RainWindows     // 窗外下雨
+BGI_Home_Night_LightOff  // 家裡 (晚上關燈)
+BGI_Home_Night_LightOn   // 家裡 (晚上開燈)
+BGI_KaoruHome            // 薰的家
+
+【場景 - 學校與日常】
+BGI_SchoolRoad           // 上學路上
+BGI_Class                // 教室 (預設)
+BGI_Class_Rain           // 教室 (下雨)
+BGI_Class_Cloud          // 教室 (陰天)
+BGI_WorkPlace            // 打工場所
+BGI_ShopingStreet        // 商店街
+BGI_NightMarket          // 夜市
+
+【場景 - 城市與特殊】
+BGI_ConvenienceStore_Outside // 便利商店外
+BGI_ConvenienceStore_Inside  // 便利商店內
+BGI_Alley                // 小巷
+BGI_Sky                  // 天空(序章)
+BGI_OutDoor_Rain         // 戶外下雨
+
+【場景 - 遊玩地點】
+BGI_Tamsui          // 淡水
+BGI_Beitou          // 北投
+BGI_TaipeiStation   // 北車商圈
+BGI_Xinyi           // 信義區
+BGI_Yinggge         // 鶯歌
+BGI_Nanliao         // 南寮漁港
+BGI_XiziWan         // 西子灣
+BGI_Kenting         // 墾丁
+
+BGI_PlayerLocation
+
+==================================================
+
+背景音樂：
+商店街
+打工
+晴天出遊
+晴天室內
+晴天戶外
+晴天校內
+薰養成
+雨天室內
+雨天戶外
+雨天校內
+霏那養成
+無音樂
+
+環境音：
+下雨室外
+下雨室內
+風聲
+
+音效：
+風鈴門鈴
+便利店門鈴
+超市飲料店塑膠袋聲音
+刷卡(錢)音效
+開門
+關門
+打雷
+風吹聲
+鳥叫聲
+雞叫聲
+手機開啟
+手機關閉
+
+
+動畫：
+Jump1	        (腳色用)	//跳一下
+Jump2	        (腳色用)	//跳兩下
+HorizontalSway	(腳色用)	//水平震動
+FadeIn	        (共用)	
+FadeOut         (共用)
+SlidIn          (標題用)

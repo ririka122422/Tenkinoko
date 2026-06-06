@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bf9b4d4a67fee24fb391a5fe2e29401, type: 3}
+  m_Name: DialogSO
+  m_EditorClassIdentifier: Assembly-CSharp::DialogSO
+  MainStory:
+    Prologue: {fileID: 4900000, guid: 4f0b3dcb36bd2a34fa8b0f564b3b0e9b, type: 3}
+    Chapter1: {fileID: 4900000, guid: 9f1de59b42d4db341b923956f50e4751, type: 3}
+    Chapter2: {fileID: 4900000, guid: eb0803c941e21514fb33a2bcb2875e06, type: 3}
+    Chapter3: {fileID: 4900000, guid: 3148f064fb07b2c41b839b471ade9fd9, type: 3}
+    Chapter4: {fileID: 4900000, guid: c784b8fb637a8824daf0afce36bba52b, type: 3}
+    Chapter5: {fileID: 0}
+    Chapter6: {fileID: 0}
+    Chapter7: {fileID: 0}
+    Chapter8: {fileID: 0}
+    Hina_BeforeBadEnd: {fileID: 0}
+    Kaoru_BeforeBadEnd: {fileID: 0}
+    Hina_Chapter1: {fileID: 0}
+    Hina_Chapter2: {fileID: 0}
+    Hina_Chapter3: {fileID: 0}
+    Hina_Chapter4: {fileID: 0}
+    Hina_Chapter5: {fileID: 0}
+    Hina_Chapter6: {fileID: 0}
+    Hina_TrueEnd: {fileID: 0}
+    Hina_TrueEnd_After: {fileID: 0}
+    Hina_BadEnd: {fileID: 0}
+    Hina_HideEnd: {fileID: 0}
+    Kaoru_Chapter1: {fileID: 0}
+    Kaoru_Chapter2: {fileID: 0}
+    Kaoru_Chapter3: {fileID: 0}
+    Kaoru_Chapter4: {fileID: 0}
+    Kaoru_BadEnd: {fileID: 0}
+    Kaoru_GoodEnd: {fileID: 0}
+  LocationEventDialog:
+    HinaEventDialogs: {fileID: 4900000, guid: 861b6da756b019748bc019e2124eca83, type: 3}
+    HomeEventDialogs: {fileID: 4900000, guid: 460b5d15a6986d9468cf1388099b0163, type: 3}
+    SchoolEventDialogs: {fileID: 4900000, guid: 5c5473c0658097d41a6f138ebf2dd8d3, type: 3}
+    WorkPlaceEventDialogs: {fileID: 4900000, guid: 43745fc983070604aa148697e9f01cab, type: 3}
+    ShoppingStreetEventDialogs: {fileID: 4900000, guid: ebd3a9a362b5fcb4daa9be10c4d6a9b1, type: 3}
+    NightMarketEventDialogs: {fileID: 0}

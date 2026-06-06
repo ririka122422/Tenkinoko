@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35b79ae4c9481842a02853c6db458da, type: 3}
+  m_Name: "\u540A\u5E36\u896A"
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: ClothStore_3
+  itemName: "\u540A\u5E36\u896A "
+  icon: {fileID: 2124374760, guid: f0dc4454fcefddf48ab08ea69f6ab193, type: 3}
+  price: 200
+  description: "\u529F\u80FD\u6027\u4E0D\u660E\uFF0C\u5B58\u5728\u611F\u6975\u5F37\u3002\r\n\u5B83\u4E0D\u9700\u8981\u4F60\u7406\u89E3\uFF0C\u5B83\u53EA\u9700\u8981\u4F60\u627F\u8A8D\uFF1A\u300C\u597D\u5566\u6211\u662F\u8B8A\u614B\u3002\u300D\r\n"
+  itemType: 3
+  limitType: 2
+  maxStock: 1

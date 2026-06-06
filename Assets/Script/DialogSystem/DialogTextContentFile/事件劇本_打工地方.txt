@@ -1,0 +1,38 @@
+{事件：進入打工}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+ 
+[DIALOG]
+OS/
+該上班了...今天的工作要...
+
+
+
+{事件：打工_努力}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+ 
+[DIALOG]
+OS/
+好啊，今天也要努力上班！
+
+
+
+
+
+{事件：打工_摸魚}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+ 
+[DIALOG]
+OS/
+……不過老闆不在，那是不是可以……

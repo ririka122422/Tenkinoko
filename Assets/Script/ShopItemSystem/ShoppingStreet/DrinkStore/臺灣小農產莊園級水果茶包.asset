@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35b79ae4c9481842a02853c6db458da, type: 3}
+  m_Name: "\u81FA\u7063\u5C0F\u8FB2\u7522\u838A\u5712\u7D1A\u6C34\u679C\u8336\u5305"
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: DrinkStore_4
+  itemName: "\u81FA\u7063\u5C0F\u8FB2\u7522\u838A\u5712\u7D1A\u6C34\u679C\u8336\u5305 "
+  icon: {fileID: -1431440368, guid: 9c3f6c9cb1cb26a4c86e62ffe700eb4f, type: 3}
+  price: 600
+  description: "\u56B4\u9078\u81FA\u7063\u4E2D\u5357\u90E8\u4E18\u9675\u5730\u5C0F\u8FB2\u6C34\u679C\uFF0C\u81EA\u7136\u66DD\u66EC\u4E03\u4E03\u56DB\u5341\u4E5D\u65E5\uFF0C\u4FDD\u7559\u5929\u7136\u98A8\u5473\uFF0C\u7D50\u5408\u65E5\u6708\u6F6D\u7279\u7522\u7D05\u8336\uFF0C\u4EA4\u7E54\u6210\u5A49\u8F49\u60A0\u63DA\u7684\u4EA4\u97FF\u66F2\u3002"
+  itemType: 1
+  limitType: 0
+  maxStock: 1

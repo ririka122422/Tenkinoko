@@ -1,0 +1,24 @@
+# Unity 產生的資料夾
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Unity Version Control 相關（移除舊系統痕跡）
+.plastic/
+plastic.ignore
+
+# Visual Studio / Rider
+.vs/
+*.csproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unity Asset Store 工具快取
+Assets/AssetStoreTools*

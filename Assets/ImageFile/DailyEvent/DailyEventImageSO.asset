@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0eb807aa21a4ec141a22dcc2392cfe53, type: 3}
+  m_Name: DailyEventImageSO
+  m_EditorClassIdentifier: Assembly-CSharp::DailyEventImageSO
+  BackToSleep: {fileID: 7400000, guid: 1552f52d8bb9f2b4a83a018f80bfa7e1, type: 2}
+  Breakfast: {fileID: 7400000, guid: 4c7c2c5084a608940b4387f8cdd39555, type: 2}
+  NoonSleep: {fileID: 7400000, guid: 564d28a378027d74d9247dd0762f6bf7, type: 2}
+  Lunch_Self: {fileID: 7400000, guid: 1ad261642bdddd1488cb59c6093498f5, type: 2}
+  Lunch_WithKaoru: {fileID: 7400000, guid: e8edbe03e36cc9041abe444cb4d7c87b, type: 2}
+  Sport: {fileID: 7400000, guid: cffe2a5a9572c824eaa736ba09de635b, type: 2}
+  Holiday_GoOut: {fileID: 7400000, guid: f4eb3ded8b804ff4b81ac44c8acdb847, type: 2}
+  Night_Dinner_Food: {fileID: 7400000, guid: 32babe139708b1d479e3ab85298976de, type: 2}
+  Night_Dinner_FoodOutside: {fileID: 7400000, guid: 95f46cffa7d53f84aa8e61347af18679, type: 2}
+  Night_Dinner_Nothing: {fileID: 7400000, guid: 53c47ae42a0643947ae4c0aff54ae8b6, type: 2}
+  Night_Interact_PatHead: {fileID: 7400000, guid: d3fad118ea3d7df498272d2fbb583705, type: 2}
+  Night_Interact_PlayGame: {fileID: 7400000, guid: 8c4bc574e17f98b4bb23320516a80c96, type: 2}
+  Night_Interact_Talk: {fileID: 7400000, guid: e6eecb50d18df4b4fac425d3233b714f, type: 2}
+  Night_Interact_Sleep: {fileID: 7400000, guid: 1552f52d8bb9f2b4a83a018f80bfa7e1, type: 2}
+  Night_NightMarket: {fileID: 7400000, guid: 75c844de380fd044b84619f0a4581046, type: 2}
+  Night_Train_Please: {fileID: 7400000, guid: 23b1e3fe9f2eb2d48b834a6efddb9c8b, type: 2}
+  Night_Train_TrainTogether: {fileID: 7400000, guid: 224ab135ef9956f42b0376588bb37d16, type: 2}
+  DefaultDailyEventAnimation: {fileID: 7400000, guid: f5bef855332a887419f7e527e92fe8f7, type: 2}

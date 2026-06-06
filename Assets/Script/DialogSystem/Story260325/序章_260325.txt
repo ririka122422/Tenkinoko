@@ -1,0 +1,213 @@
+{序章 改變1}
+[MOVE]
+SwitchBgm / 霏那養成 / 1.0
+Delay / 1
+DialogTextPad / Show
+
+[DIALOG]
+*男主*/
+「起床了！你這個白色香菇頭！」
+
+[DIALOG]
+OS/
+叫了好幾次還賴在床上呼呼大睡的嬌小身軀，我稍微提高了音量。
+
+[MOVE]
+BGI / SetImg / CG_OnBedHina_Night_Sleep
+BGI / Show
+BGI / SetAnime / FadeIn
+
+Delay / 1
+
+[DIALOG]
+OS/
+明明昨天才答應我說不會在這裡白吃白喝，會好好報答我收留她的恩情。
+
+[DIALOG]
+OS/
+結果第一天早上就呼呼大睡。
+
+[DIALOG]
+？？？/
+「嗚...再讓我睡一下下...」
+
+[DIALOG]
+OS/
+這傢伙可能是在外面流浪太久，難得在舒服的床睡上一覺？
+可真會賴床。
+
+[DIALOG]
+OS/
+女孩名叫霏那，是我昨天在路邊好心收留的無家可歸者。
+
+[DIALOG]
+OS/
+一時的憐憫之心，讓我做出了收留她的決定。
+
+[DIALOG]
+OS/
+而她也答應我不會帶給我麻煩，會幫助我做許多家事來補償還借居這件事情。
+
+[DIALOG]
+OS/
+結果剛才鬧鐘都已經響了三次還沒有清醒的跡象。
+
+[DIALOG]
+*男主*/
+「真是的...我昨天到底在想什麼啊？」
+
+[DIALOG]
+*男主*/
+「喂！已經早上了。太陽曬屁股了喔！」
+
+[DIALOG]
+OS/
+該怎麼叫醒她呢?
+
+
+
+
+
+{序章 改變2}
+[MOVE]
+BGI / SetImg / CG_OnBedHina_Night_Sleep
+BGI / Show
+BGI / SetAnime / FadeIn
+
+[DIALOG]
+OS/
+再度嘗試後，回應我的扔然只有平穩的呼吸聲。
+
+[DIALOG]
+OS/
+乾脆拉開窗簾讓陽光直接曬在她身上就會醒了吧？
+
+[MOVE]
+BGI / SetAnime / FadeOut
+Delay / 1
+
+[DIALOG]
+OS/
+唰——
+
+[MOVE]
+BGI / SetImg / BGI_Home_RainWindows
+BGI / Show
+BGI / SetAnime / FadeIn
+
+Delay / 1
+
+[DIALOG]
+OS/
+我拉開房間的窗簾，可是外面一片昏暗。
+
+[DIALOG]
+OS/
+外頭是稀里嘩啦的大雨天。
+
+[DIALOG]
+OS/
+現在可是早上八點了，可是外頭卻灰矇矇的非常陰暗。
+
+[DIALOG]
+*男主*/
+「也是，出太陽就是奇蹟了......」
+
+[DIALOG]
+OS/
+台北已經連續下了一整個月的雨了，從來沒有停下的跡象。
+
+[DIALOG]
+OS/
+而氣象預報也說大雨還會繼續下去，不確定還會下多久。
+
+
+[MOVE]
+BGI / SetAnime / FadeOut
+
+Delay / 1
+
+
+
+
+
+
+{序章 改變4}
+
+[MOVE]
+BGI / SetImg / BGI_Home_Rain
+BGI / Show
+BGI / SetAnime / FadeIn
+Hina / SetImg / Hina_HomeEyesClosed
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+Delay / 1
+
+[DIALOG]
+霏那/
+「嗚...早安啊。」
+
+[DIALOG]
+OS/
+霏那從床上緩緩坐起，似乎是聞到了早餐的香氣肚子餓醒來了。
+
+[DIALOG]
+*男主*/
+「你不看看現在都幾點了，昨天還說不會給我添麻煩？」
+
+[MOVE]
+Hina / SetImg / Hina_HomeSleepy
+Hina / Show
+
+[DIALOG]
+霏那/
+「對、對、對不起！因為太久沒有睡到這麼舒服的床了，所以...不小心賴了一下床，欸嘿嘿。」
+
+[DIALOG]
+OS/
+霏那心虛的看向我同時露出傻笑。
+
+[DIALOG]
+OS/
+本來想再多訓幾句的，可是時間上不允許。
+
+[DIALOG]
+*男主*/
+「算了，我等等要去上學了，你早餐吃完後幫我把乾的衣服收好。」
+
+[DIALOG]
+*男主*/
+「然後把地板整理用拖把托乾淨，最後記得開除濕機。」
+
+[DIALOG]
+*男主*/
+「在今天下午我回來之前完成，有問題嗎？」
+
+[DIALOG]
+OS/
+我向霏那交代了一些簡單的事情，用來抵免昨天的借宿費。
+
+[DIALOG]
+OS/
+這種一般人可以輕易完成的工作應該算便宜她了吧？
+
+[MOVE]
+Hina / SetImg / Hina_HomeConfident
+Hina / Show
+
+[DIALOG]
+霏那/
+「沒問題，包在我身上吧！」
+
+[DIALOG]
+OS/
+霏那露出了一臉自信的表情，我真的有辦法相信他嗎？
+
+[DIALOG]
+OS/
+算了，反正我還可以透過監視器檢查家裡狀況，必要時還能趕回家。
+
+[DIALOG]
+OS/
+我得趕快出門上課了。

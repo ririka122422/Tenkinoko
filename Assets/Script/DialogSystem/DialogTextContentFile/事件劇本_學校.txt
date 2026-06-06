@@ -1,0 +1,184 @@
+
+### 上學時段
+
+{上學/晴}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 晴天校內 / 1.0
+BGI / SetImg / BGI_PlayerLocation
+Kaoru / SetImg / Kaoru_Happy
+Kaoru / SetPos / 5
+Kaoru / Show
+
+[DIALOG]
+薰/
+早安啊*男主*，今天是個好天氣呢！
+
+[DIALOG]
+*男主*/
+早安啊小薰。
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Normal
+
+[DIALOG]
+OS/
+乾，每次她找我搭話心跳都好快……不行我得乖乖上課……
+
+[MOVE]
+BGI / SetAnime / FadeOut
+[MOVE]
+Kaoru / Hide
+Delay / 1
+BGI / SetAnime / FadeIn
+
+[DIALOG]
+老師/
+今天的課就上到這裡...
+
+[DIALOG]
+*男主*/
+上完早上的課了，接下來該做些什麼呢？
+
+
+
+
+
+{上學/雨/無薰}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 雨天室內 / 1.0
+BGI / SetImg / BGI_PlayerLocation
+
+[DIALOG]
+OS/
+小薰今天沒有來啊……是下雨的緣故嗎……
+
+[DIALOG]
+OS/
+整理心情好好上課吧。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+Delay / 1
+BGI / SetAnime / FadeIn
+
+[DIALOG]
+老師/
+今天的課就上到這裡...
+
+[DIALOG]
+*男主*/
+上完早上的課了，接下來該做些什麼呢？
+
+
+
+
+
+
+
+
+{上學/雨/有薰}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 雨天室內 / 1.0
+BGI / SetImg / BGI_PlayerLocation
+
+[DIALOG]
+*男主*/
+早安啊小薰。
+
+[MOVE]
+Kaoru / SetImg / Kaoru_EyesClosed
+Kaoru / SetPos / 5
+Kaoru / Show
+
+[DIALOG]
+薰/
+……啊……是你啊，早安……
+
+[MOVE]
+Kaoru / SetImg / Kaoru_Doubtful
+
+[DIALOG]
+OS/
+看起來心情不太好呢……是雨天影響的吧……
+
+[MOVE]
+BGI / SetAnime / FadeOut
+Delay / 1
+BGI / SetAnime / FadeIn
+
+[DIALOG]
+老師/
+今天的課就上到這裡...
+
+[DIALOG]
+*男主*/
+上完早上的課了，接下來該做些什麼呢？
+
+
+
+
+{事件：午休開始}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+ 
+[DIALOG]
+OS/
+上完早上的課了，接下來該做些什麼呢？
+ 
+
+{事件：學校自己吃午餐結束}
+ [MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+
+[DIALOG]
+OS/
+吃完飯了，接下來要做甚麼呢?
+
+
+
+{事件：學校上課結束}
+ [MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+
+[DIALOG]
+OS/
+上完課了，接下來要做甚麼呢?
+
+
+{事件：學校小睡結束}
+ [MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+
+[DIALOG]
+OS/
+睡了個好覺，接下來要做甚麼呢?
+
+
+{事件：學校運動結束}
+ [MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+
+[DIALOG]
+OS/
+運動完了，接下來要做甚麼呢?

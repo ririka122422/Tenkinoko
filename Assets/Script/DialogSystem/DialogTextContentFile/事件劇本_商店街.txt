@@ -1,0 +1,51 @@
+
+{事件：去商店街}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / Hide
+BGI_Transparent
+SwitchBgm / 商店街 / 1.0
+
+[DIALOG]
+OS/
+來到了商店街，該買些什麼嗎？
+ 
+{事件：勇闖禁區}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+SwitchBgm / 打工 / 1.0
+BGI / SetImg / CG_Kaoru_Before_BE
+BGI / SetAnime / FadeIn
+BGI / Show
+Title / BaseTitle / SlideIn / 薰BE 勇闖禁區
+Delay / 1
+DialogTextPad / Show
+
+[DIALOG]
+OS/
+...
+
+[MOVE]
+Title / BaseTitle / FadeOut / 薰BE 勇闖禁區
+Delay / 1
+
+[DIALOG]
+OS/
+......
+
+[DIALOG]
+薰/
+挖靠​你​怎麼​在​這裡​啊​?
+
+[MOVE]
+BGI / SetAnime / FadeOut
+
+[DIALOG]
+OS/
+你知道的太多了......
+
+[MOVE]
+DialogTextPad / Hide
+Delay / 1

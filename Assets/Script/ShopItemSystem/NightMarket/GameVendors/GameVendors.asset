@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 382b5f258ba92b848a93f6b608a2b186, type: 3}
+  m_Name: GameVendors
+  m_EditorClassIdentifier: Assembly-CSharp::Store
+  StoreName: "\u904A\u6232\u6524"
+  StoreDescription: "\u904A\u6232\u6524"
+  StoreItems:
+  - {fileID: 11400000, guid: 74b2dc0b8a6cc1e4786650f588970726, type: 2}
+  - {fileID: 11400000, guid: 5962e4a4e7879f644b4c9c8c0b4a3112, type: 2}
+  - {fileID: 11400000, guid: 530015feb5453db4caf6394bb1209799, type: 2}
+  shopThemePack: {fileID: 11400000, guid: e3a692eebb22b324a9ff2c7a3b3acd94, type: 2}

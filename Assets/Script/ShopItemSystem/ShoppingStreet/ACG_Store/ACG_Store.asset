@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 382b5f258ba92b848a93f6b608a2b186, type: 3}
+  m_Name: ACG_Store
+  m_EditorClassIdentifier: Assembly-CSharp::Store
+  StoreName: "\u5B89\u9E97\u7F8E\u7279"
+  StoreDescription: "\u5B89\u9E97\u7F8E\u7279"
+  StoreItems:
+  - {fileID: 11400000, guid: 8183b02d34fd6874c84ed6771fd67617, type: 2}
+  - {fileID: 11400000, guid: 9b2c2a76cc72e3044963a638474867ea, type: 2}
+  - {fileID: 11400000, guid: 8bd5415da68842d4bb9647b6292ede68, type: 2}
+  shopThemePack: {fileID: 11400000, guid: adc3a7a98c8d66b479cf798863e0776e, type: 2}

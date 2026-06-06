@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0918889c9ae91d0479c810f4199631dc, type: 3}
+  m_Name: AudioPool_SO
+  m_EditorClassIdentifier: Assembly-CSharp::AudioPool_SO
+  bgmList:
+  - {fileID: 11400000, guid: 7955eaca2ac89114fb605d8219163269, type: 2}
+  - {fileID: 11400000, guid: d1191ee83596e8f4db557e34714b9101, type: 2}
+  - {fileID: 11400000, guid: a2768c2d87681fa409a829173228e56e, type: 2}
+  - {fileID: 11400000, guid: 15a348323b869d040993da9a95a8f557, type: 2}
+  - {fileID: 11400000, guid: 8ec59a15fc084e9459893be4ab4c7499, type: 2}
+  - {fileID: 11400000, guid: 02c9c26ccc5832a4589854b83fa21bcf, type: 2}
+  - {fileID: 11400000, guid: 15a4d1d8dcf5ca849ba9e48b66cd9b26, type: 2}
+  - {fileID: 11400000, guid: 1c1f59308938aa04aa445a2321adf321, type: 2}
+  - {fileID: 11400000, guid: ba148585b5838fe469cd97b9bd2ac64d, type: 2}
+  - {fileID: 11400000, guid: 6f89769a246b5fa4c90cb9aa533b657a, type: 2}
+  - {fileID: 11400000, guid: 7855e6f785e143641a0b24cbe9eb0762, type: 2}
+  - {fileID: 11400000, guid: 395836a81c677a649881ed7af6c21f99, type: 2}
+  Sfx_Click: {fileID: 8300000, guid: 889ba3e30204b6848ac319b3c7147178, type: 3}
+  Sfx_Hover: {fileID: 8300000, guid: e19b814126ec1e143b789f0d1725fcab, type: 3}
+  Sfx_Default: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Sfx_Load: {fileID: 8300000, guid: 8485481f7665a0d43bac9013c95b3b5f, type: 3}
+  Sfx_Pop: {fileID: 8300000, guid: 3b38ab93cf14ace4eab77de014a38844, type: 3}
+  Sfx_Save: {fileID: 8300000, guid: d17e556efbb3c3a428e034057e5e17ac, type: 3}
+  Sfx_Transition: {fileID: 8300000, guid: 10e08c8988daeb543b7e67fce971f9d9, type: 3}
+  Sfx_DoorBell: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Sfx_Enter_ConvenienceStore: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Sfx_PayMoney: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Sfx_OpenDoor: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Sfx_CloseDoor: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Sfx_Thunder: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Sfx_Wind: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Sfx_Bird: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Evm_Rain_OutSide: {fileID: 8300000, guid: c56c9914648087d43a08a958aadfb566, type: 3}
+  Evm_Rain_InSide: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Evm_Sunny: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}
+  Evm_Null: {fileID: 8300000, guid: 0fe1468619515cb4bbbe10f2eb54497c, type: 3}

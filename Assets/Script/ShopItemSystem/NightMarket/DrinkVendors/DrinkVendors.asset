@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 382b5f258ba92b848a93f6b608a2b186, type: 3}
+  m_Name: DrinkVendors
+  m_EditorClassIdentifier: Assembly-CSharp::Store
+  StoreName: "\u98F2\u6599\u6524"
+  StoreDescription: "\u98F2\u6599\u6524"
+  StoreItems:
+  - {fileID: 11400000, guid: 4e377f8238859ec458461e47fae0936b, type: 2}
+  - {fileID: 11400000, guid: adff9c4d031738349878d93f4c2ecd5e, type: 2}
+  - {fileID: 11400000, guid: 49b90b51598178a4c9212062ca449a6a, type: 2}
+  - {fileID: 11400000, guid: 07ad53244371733459e57c9dfe759c5e, type: 2}
+  shopThemePack: {fileID: 11400000, guid: 5917f94124cbe3542af7459604175b1d, type: 2}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35b79ae4c9481842a02853c6db458da, type: 3}
+  m_Name: "\u81EA\u52A9\u9910\u4FBF\u7576"
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: SuperMarket_4
+  itemName: "\u81EA\u52A9\u9910\u4FBF\u7576 "
+  icon: {fileID: 1345339513, guid: 2fee0462f2596964f82b79ed7d5edb71, type: 3}
+  price: 300
+  description: "\u54C7\uFF0C\u4ECA\u5929\u5C45\u7136\u6709\u6EF7\u86CB\uFF0C\u662F\u4E0D\u662F\u7D71\u4E00\u767C\u7968\u4E2D\u734E\u4E86\uFF1F\r\n\u7D50\u5E33\u6642\u8A18\u5F97\u53EB\u8001\u95C6\u5A18\u59D0\u59D0\uFF0C\u6839\u64DA\u4EBA\u985E\u884C\u70BA\u5B78\u5C08\u5BB6\u5BE6\u6E2C\uFF0C\u5E73\u5747\u4E0B\u4F86\u6BCF\u6B21\u884C\u52D5\u53EF\u4EE5\u7701\u4E0B\u7D048\uFF5E12\u5143\u3002\r\n"
+  itemType: 5
+  limitType: 1
+  maxStock: 1
+  cookingDifficulty: 2
+  foodEffects: []

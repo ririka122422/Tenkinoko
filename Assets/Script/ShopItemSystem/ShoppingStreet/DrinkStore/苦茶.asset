@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35b79ae4c9481842a02853c6db458da, type: 3}
+  m_Name: "\u82E6\u8336"
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: DrinkStore_5
+  itemName: "\u82E6\u8336"
+  icon: {fileID: 1899197653, guid: 678d1acaea53ee1479dedc7f93511cf1, type: 3}
+  price: 10
+  description: "\u53E4\u4EBA\u6709\u4E91\uFF1A\u300C\u826F\u85E5\u82E6\u53E3\u300D\uFF0C\u4F86\u81EA\u8001\u7956\u5B97\u7684\u667A\u6167\u7D50\u6676\u50B3\u627F\uFF0C\u6DFB\u52A0\u4E8618\u7A2E\u85E5\u8349\u71AC\u88FD\u7684\u6F22\u65B9\u98F2\u54C1\uFF0C\u529F\u7528\u6709\u6E05\u71B1\u89E3\u6BD2\u3001\u964D\u706B\u6C23\u3001\u5065\u813E\u4EE5\u53CA\u61F2\u7F70\u5728\u7D9C\u85DD\u7BC0\u76EE\u88E1\u9762\u7684\u8001\u9F20\u5C4E\u3002\r\n\u6EAB\u99A8\u63D0\u9192\uFF1A\u9019\u4E0D\u53EA\u662F\u98F2\u6599\uFF0C\u800C\u662F\u4E00\u7A2E\u4EBA\u751F\u9053\u7406\r\n"
+  itemType: 7
+  limitType: 0
+  maxStock: 1
+  cookingDifficulty: 0
+  foodEffects:
+  - effectType: 3
+    value: 0
+    endingType: 0

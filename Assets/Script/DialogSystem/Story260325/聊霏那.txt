@@ -1,0 +1,753 @@
+{聊霏那1}
+[MOVE]
+SwitchBgm / 霏那養成 / 1.0
+DialogTextPad / Show
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+
+[DIALOG]
+*男主*/
+「你沒有其他的親人了嗎？」
+
+[MOVE]
+Hina / SetImg / Hina_HomeWorried
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+「嗯，當我有意識時，我就已經在陌生的街道上了。」
+
+[DIALOG]
+OS/
+那還真是莫名其妙，不過也有可能她是撞到頭之類的受傷失憶了？
+
+[DIALOG]
+*男主*/
+「任何認識的人都不記得？」
+
+[DIALOG]
+霏那/
+「呃...沒有。」
+
+[DIALOG]
+OS/
+霏那思考了一下，像是在猶豫的樣子。
+
+[MOVE]
+Hina / SetImg / Hina_HomeConfident
+Hina / Show
+
+[DIALOG]
+霏那/
+「雖然這麼說你可能不信，可是我其實是被生下來改變現在這糟糕的天氣的。」
+
+[DIALOG]
+OS/
+...
+
+[DIALOG]
+OS/
+......
+
+[DIALOG]
+OS/
+
+[DIALOG]
+OS/
+看來真的是撞到頭了。
+
+[MOVE]
+Hina / SetImg / Hina_HomeMad
+Hina / Show
+
+[DIALOG]
+霏那/
+「喂！你不要一副撿到神經病的樣子好不好！我可是上天派來的偉大使者欸！」
+
+[DIALOG]
+OS/
+霏那嘗試辯解。
+
+[DIALOG]
+*男主*/
+「改變天氣什麼的，那上天是誰？你要怎麼證明？妳不如說妳是外星人好了。」
+
+[DIALOG]
+OS/
+霏那被我問的一時語塞。
+
+[MOVE]
+Hina / SetImg / Hina_HomeCry
+Hina / Show
+
+[DIALOG]
+霏那/
+「啊！我不是外星人啦，嗚...」
+
+[MOVE]
+Hina / SetImg / Hina_HomeConfident
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「之後我會向你證明的，只是現在沒辦法。」
+
+[DIALOG]
+OS/
+唉...看來她是不打算老實交代，還是找時間去調查看看有沒有失蹤人口吧。
+
+
+
+
+
+{聊霏那2}
+[MOVE]
+SwitchBgm / 霏那養成 / 1.0
+DialogTextPad / Show
+BGI / SetImg / BGI_PlayerLocation
+BGI / Show
+Hina / SetImg / Hina_HomeConfident
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+
+[DIALOG]
+霏那/
+「哼哼哼！我已經做好準備了！」
+
+[DIALOG]
+OS/
+霏那擺出自信十足的表情。
+
+[DIALOG]
+*男主*/
+「你要做什麼？」
+
+[DIALOG]
+OS/
+我有些狐疑的看著霏那。
+
+[MOVE]
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「讓我來展示一次我的能力吧，這樣你就會相信我的對吧？」
+
+[DIALOG]
+*男主*/
+「真好啊，那你快點把天氣變晴天吧！」
+
+[MOVE]
+Hina / SetAnime / FadeOut
+Delay / 1
+BGI / SetImg / BGI_Home_RainWindows
+BGI / SetAnime / FadeIn
+Delay / 1
+
+[DIALOG]
+OS/
+霏那走到床邊，接著打開落地窗，走向陽台。
+
+[DIALOG]
+OS/
+戶外的大雨稀里嘩啦的下個不停，可是霏那還是踏出房間走到陽台上。
+
+[MOVE]
+BGI / SetImg / CG_HinaChangeWeather
+BGI / SetAnime / FadeIn
+Delay / 1
+
+[DIALOG]
+OS/
+飛濺的雨水很快浸濕了她的身體，只見霏那像是舉行儀式一般高舉雙手。
+
+[DIALOG]
+OS/
+...
+
+[DIALOG]
+OS/
+......
+
+[DIALOG]
+OS/
+突然，雨聲漸漸變小，最後真的停了。
+
+[DIALOG]
+*男主*/
+「什...？」
+
+[DIALOG]
+OS/
+連續下了一個多月的大雨，在這一瞬間停止了。
+
+[MOVE]
+BGI / SetImg / BGI_PlayerLocation
+BGI / SetAnime / FadeIn
+Delay / 1
+Hina / Show
+Hina / SetImg / Hina_HomeConfident
+Hina / SetAnime / FadeIn
+Delay / 1
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「怎麼樣，我很厲害吧！」
+
+[DIALOG]
+OS/
+我說不出話來，非常震驚。
+
+[DIALOG]
+OS/
+霏那笑著轉過身轉向我，臉和頭髮上還殘留著雨水，低落在她腳邊，形成小水窪。
+
+[DIALOG]
+霏那/
+「我還可以把天氣變成...」
+
+[MOVE]
+Hina / SetAnime / FadeOut
+Delay / 1
+
+[DIALOG]
+OS/
+話還沒說完，霏那就一個踉蹌，倒在了床上。
+
+[DIALOG]
+*男主*/
+「喂！霏那，你怎麼了？喂...」
+
+[DIALOG]
+OS/
+我上前靠近，卻發現她已經呼呼大睡了起來。
+
+[DIALOG]
+OS/
+這麼作的代價難道是很消耗體力嗎？
+
+[DIALOG]
+OS/
+儘管很不可思議，不過雨停了也是千真萬確。
+
+[DIALOG]
+OS/
+難道是巧合？
+
+[DIALOG]
+OS/
+
+
+[MOVE]
+BGI / SetImg / BGI_PlayerLocation
+BGI / SetAnime / FadeOut
+Delay / 1
+BGI / SetAnime / FadeIn
+Delay / 1
+
+[DIALOG]
+OS/
+過了幾分鐘，窗外又傳來了下雨的聲音，看來大雨還是繼續下下去了。
+
+[DIALOG]
+OS/
+與此同時，霏那也醒了過來。
+
+[MOVE]
+Hina / Show
+Hina / SetImg / Hina_HomeSleepy
+Hina / SetAnime / FadeIn
+
+[DIALOG]
+霏那/
+「嘿嘿，改變天氣還真是消耗體力的事情，不過這下你相信我了吧！」
+
+[DIALOG]
+*男主*/
+「誰能保證這不是巧合。」
+
+[MOVE]
+Hina / Show
+Hina / SetImg / Hina_HomeMad
+
+[DIALOG]
+霏那/
+「哼！真是沒禮貌，人家都已經努力到暈過去了還要說這是巧合。」
+
+[MOVE]
+Hina / Show
+Hina / SetImg / Hina_HomeNormal
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「下次你指定一個天氣讓我改變，當然，等我有力氣的時候。」
+
+
+
+
+
+
+{霏那歸來}
+[MOVE]
+SwitchBgm / 雨天室內 / 1.0
+BGI / Hide
+DialogTextPad / Show
+Hina / SetImg / Hina_HomeEyesClosed
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+OS/
+天還沒亮，霏那就起床了。
+
+[DIALOG]
+OS/
+她站在窗邊，一動也不動地望著窗外漆黑的街道。
+
+[MOVE]
+Hina / SetImg / Hina_HomeConfident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「我今天要去拯救台北了。」
+
+[DIALOG]
+OS/
+霏那轉過身，說得輕描淡寫，就像在說今天要出門買個東西一樣。
+
+[DIALOG]
+*男主*/
+「等等...你說要去哪？」
+
+[MOVE]
+Hina / SetImg / Hina_HomeNormal
+
+[DIALOG]
+霏那/
+「這次，我感覺自己真的準備好了。」
+
+[DIALOG]
+OS/
+她的語氣平靜而篤定，眼裡有著某種我從未見過的光芒。
+
+[DIALOG]
+*男主*/
+「那...你還會回來嗎？」
+
+[MOVE]
+Hina / SetImg / Hina_HomeHappy
+
+[DIALOG]
+霏那/
+「謝謝你，*男主*。」
+
+[DIALOG]
+OS/
+霏那沒有正面回答，只是對我露出了一個自信的微笑。
+
+[MOVE]
+Hina / Hide
+SwitchBgm / 無音樂 / 1.0
+BGI / SetAnime / FadeOut
+Delay / 1
+
+[DIALOG]
+OS/
+霏那轉身，踏出了家門。
+
+[MOVE]
+BGI / SetImg / BGI_Sky
+BGI / SetAnime / FadeIn
+SwitchBgm / 晴天戶外 / 1.0
+Delay / 1
+
+[DIALOG]
+OS/
+不知道過了多久，窗外的天空突然放晴了。
+
+[DIALOG]
+OS/
+並不是過去短暫的放晴，而是天空沒有半片烏雲的晴空萬里。
+
+[DIALOG]
+OS/
+隔壁傳來了人們驚喜的呼聲，外面的孩子們跑了出來，台北又看到了太陽。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+SwitchBgm / 無音樂 / 1.0
+Delay / 2
+BGI / SetImg / BGI_Home_Sunny
+BGI / SetAnime / FadeIn
+Delay / 1
+
+[DIALOG]
+OS/
+霏那沒有回來。
+
+[DIALOG]
+OS/
+我坐在陽光灑落的房間裡，凝視著她曾經睡過的那個角落。
+
+[DIALOG]
+OS/
+屋簷下的晴天娃娃在微風中輕輕搖曳，陽光照在上面，閃著金色的光。
+
+[DIALOG]
+OS/
+屋簷下的晴天娃娃在微風中輕輕搖曳，陽光照在上面，閃著金色的光。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+SwitchBgm / 無音樂 / 1.0
+Delay / 2
+BGI / SetImg / BGI_Home_Sunny
+BGI / SetAnime / FadeIn
+SwitchBgm / 晴天室內 / 1.0
+Delay / 1
+
+[DIALOG]
+OS/
+不過......幾天後的傍晚，門鈴響了。
+
+[DIALOG]
+OS/
+就在幾天後的傍晚，門鈴響了。
+
+[MOVE]
+Hina / SetImg / Hina_HomeNormal
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+「我回來了，*男主*。」
+
+[DIALOG]
+OS/
+站在門口的，是穿著和過去一樣的白色洋裝的霏那。
+
+[DIALOG]
+OS/
+她看起來有點疲憊，臉上卻帶著一個鬆了口氣的微笑。
+
+[MOVE]
+Hina / SetImg / Hina_HomeConfident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「怎麼樣，我是不是很厲害！」
+
+[DIALOG]
+OS/
+我忍不住笑了出來。
+
+[DIALOG]
+OS/
+往後的日子，霏那繼續住在家裡，一切和從前沒什麼兩樣。
+
+[DIALOG]
+OS/
+我們還是為了瑣碎的小事鬥嘴，還是在晴天的時候一起走出去曬太陽。
+
+[DIALOG]
+OS/
+只是偶爾，霏那會站在陽台上，望著恢復正常的台北天空發呆。
+
+[MOVE]
+Hina / SetImg / Hina_HomeNormal
+
+[DIALOG]
+霏那/
+「還好我選擇回來了。」
+
+[DIALOG]
+OS/
+那天傍晚，霏那輕聲說道，語氣平靜，像是說給自己聽的。
+
+[DIALOG]
+OS/
+我沒有問她這句話是什麼意思。
+
+[DIALOG]
+OS/
+因為我想，我已經知道了。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+DialogTextPad / Hide
+SwitchBgm / 無音樂 / 1.0
+Delay / 1
+
+[DIALOG]
+OS/
+【Good END：霏那歸來】
+
+
+
+{逃出生天}
+[MOVE]
+SwitchBgm / 雨天室內 / 1.0
+BGI / Hide
+DialogTextPad / Show
+Hina / SetImg / Hina_HomeEyesClosed
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+OS/
+天還沒亮，霏那就起床了。
+
+[DIALOG]
+OS/
+她站在窗邊，一動也不動地望著窗外漆黑的街道。
+
+[MOVE]
+Hina / SetImg / Hina_HomeConfident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「我今天要去拯救台北了。」
+
+[DIALOG]
+OS/
+霏那轉過身，說得輕描淡寫，就像在說今天要出門買個東西一樣。
+
+[DIALOG]
+*男主*/
+「等等...你說要去哪？」
+
+[MOVE]
+Hina / SetImg / Hina_HomeNormal
+
+[DIALOG]
+霏那/
+「這次，我感覺自己真的準備好了。」
+
+[DIALOG]
+OS/
+她的語氣平靜而篤定，眼裡有著某種我從未見過的光芒。
+
+[DIALOG]
+*男主*/
+「那...你還會回來嗎？」
+
+[MOVE]
+Hina / SetImg / Hina_HomeHappy
+
+[DIALOG]
+霏那/
+「謝謝你，*男主*。」
+
+[DIALOG]
+OS/
+霏那沒有正面回答，只是對我露出了一個自信的微笑。
+
+[MOVE]
+Hina / Hide
+SwitchBgm / 無音樂 / 1.0
+BGI / SetAnime / FadeOut
+Delay / 1
+
+[DIALOG]
+OS/
+霏那轉身，踏出了家門。
+
+[MOVE]
+BGI / SetImg / BGI_Sky
+BGI / SetAnime / FadeIn
+SwitchBgm / 晴天戶外 / 1.0
+Delay / 1
+
+[DIALOG]
+OS/
+不知道過了多久，窗外的天空突然放晴了。
+
+[DIALOG]
+OS/
+並不是過去短暫的放晴，而是天空沒有半片烏雲的晴空萬里。
+
+[DIALOG]
+OS/
+隔壁傳來了人們驚喜的呼聲，外面的孩子們跑了出來，台北又看到了太陽。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+SwitchBgm / 無音樂 / 1.0
+Delay / 1
+BGI / SetImg / BGI_Home_Sunny
+BGI / SetAnime / FadeIn
+Delay / 1
+
+[DIALOG]
+OS/
+霏那再也沒有回來。
+
+[DIALOG]
+OS/
+我坐在陽光灑落的房間裡，凝視著她曾經睡過的那個角落。
+
+[DIALOG]
+OS/
+屋簷下的晴天娃娃在微風中輕輕搖曳，陽光照在上面，閃著金色的光。
+
+[DIALOG]
+OS/
+我這才終於相信了。
+
+[DIALOG]
+OS/
+她說的，全都是真的。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+DialogTextPad / Hide
+SwitchBgm / 無音樂 / 1.0
+Delay / 1
+
+[DIALOG]
+OS/
+【BAD END：逃出生天】
+
+
+
+
+{結局：霏那離去}
+[MOVE]
+SwitchBgm / 晴天室內 / 1.0
+BGI / SetImg / BGI_Home_Sunny
+BGI / Show
+BGI / SetAnime / FadeIn
+Delay / 1
+DialogTextPad / Show
+Hina / SetImg / Hina_HomeHappy
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+「太好了！天氣成功恢復正常了呢！」
+
+[DIALOG]
+OS/
+霏那望著窗外的晴天這麼說道。
+
+[DIALOG]
+OS/
+經過上次調整天氣後，持續維持了好幾個小時晴天，再也沒有下雨了。
+
+[DIALOG]
+OS/
+連續下了好幾個月的雨終於真正的停了下來。
+
+[DIALOG]
+*男主*/
+「這陣子的努力練習總算有了成果，恭喜啊！」
+
+[MOVE]
+Hina / SetImg / Hina_HomeConfident
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+「嘻嘻！」
+
+[DIALOG]
+OS/
+霏那雙手叉腰，露出了得意的笑容。
+
+[DIALOG]
+霏那/
+「這樣一來，我的任務完成了呢......」
+
+[DIALOG]
+*男主*/
+「接下來妳打算怎麼辦？」
+
+[DIALOG]
+OS/
+我走到霏那旁邊，抬頭望著許久不見的萬里晴空。
+
+[MOVE]
+Hina / SetImg / Hina_HomeHappy
+
+[DIALOG]
+霏那/
+「我會回到屬於我的地方，謝謝你這陣子的照顧阿，*男主* 。」
+
+[DIALOG]
+OS/
+霏那轉過身，對我露出開心的笑容。
+
+[MOVE]
+Hina / Hide
+BGI / SetAnime / FadeOut
+Delay / 1
+BGI / SetAnime / FadeIn
+
+[DIALOG]
+OS/
+下午，霏那離開家裡。
+
+[DIALOG]
+OS/
+我慢慢的走回房間，和她的各種記憶開始想跑馬燈似的浮現出來，這也是我第一次和別人一起生活。
+
+[DIALOG]
+OS/
+總覺得霏那的離去像是生活中什麼突然消失了一半，有些空虛的感覺。
+
+[DIALOG]
+OS/
+發現霏那落下的晴天娃娃髮圈躺在家裡的沙發上。
+
+[DIALOG]
+OS/
+我立刻抓起髮圈衝出家門。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+SwitchBgm / 無音樂 / 1.0
+Delay / 0.5
+BGI / SetImg / BGI_SchoolRoad
+BGI / SetAnime / FadeIn
+SwitchBgm / 晴天戶外 / 1.0
+
+[DIALOG]
+*男主*/
+「霏那！你的東西忘記拿了！」
+
+[DIALOG]
+OS/
+可是，道路望到盡頭，卻完全沒有任何白色的身影。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+SwitchBgm / 無音樂 / 1.0
+Delay / 1
+BGI / SetImg / BGI_Home_Sunny
+BGI / SetAnime / FadeIn
+SwitchBgm / 晴天室內 / 1.0
+
+[DIALOG]
+OS/
+往後的日子恢復正常。
+
+[DIALOG]
+OS/
+屋簷下方的晴天娃娃還殘留著雨水沖刷的痕跡，我沒有取下祂們，而是讓祂們留在那裡，當作霏那曾經存在過的的證明。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+DialogTextPad / Hide
+SwitchBgm / 無音樂 / 1.0
+Delay / 1

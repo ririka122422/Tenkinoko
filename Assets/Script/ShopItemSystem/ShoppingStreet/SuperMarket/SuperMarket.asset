@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 382b5f258ba92b848a93f6b608a2b186, type: 3}
+  m_Name: SuperMarket
+  m_EditorClassIdentifier: Assembly-CSharp::Store
+  StoreName: "\u8D85\u5E02"
+  StoreDescription: "\u8D85\u5E02"
+  StoreItems:
+  - {fileID: 11400000, guid: 44a41d8c2afba6e4281968b1a2140a4a, type: 2}
+  - {fileID: 11400000, guid: 86a9a61fe398df442979979c3d112707, type: 2}
+  - {fileID: 11400000, guid: e231533c606c73143b5b878f7cf79fee, type: 2}
+  - {fileID: 11400000, guid: 19503bcb4fed2fc458a38b8e9df3b48d, type: 2}
+  - {fileID: 11400000, guid: 104cac13f9de67947aff413ba635e7d8, type: 2}
+  - {fileID: 11400000, guid: 8e930b3bc1379f74aadb9d0a054827d3, type: 2}
+  - {fileID: 11400000, guid: f3e396ea1fbb1a241ae3fc8d70afa346, type: 2}
+  shopThemePack: {fileID: 11400000, guid: 3313f4cae03b9db42bf5df5d730f01bf, type: 2}

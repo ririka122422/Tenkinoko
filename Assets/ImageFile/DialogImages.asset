@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792d2b524b717ab42ac3408d6f84073d, type: 3}
+  m_Name: DialogImages
+  m_EditorClassIdentifier: Assembly-CSharp::DialogImageSO
+  NullSprit: {fileID: 1409025546, guid: 05b938b9c67fcf94db198784857097f6, type: 3}
+  Hina_Normal: {fileID: 204125526, guid: bda26255a00ffbf4ab4bc94cc5d5d40c, type: 3}
+  Hina_Happy: {fileID: 800702644, guid: 6ceee074246ab2d4a9f12c3d16f88eef, type: 3}
+  Hina_Mad: {fileID: 1534269195, guid: a219838b29dd77247aef3d20d7130d2d, type: 3}
+  Hina_Cry: {fileID: 1156802353, guid: eb5f29bda50b017469cc2f4fa9feb429, type: 3}
+  Hina_Confident: {fileID: -1029750151, guid: a80032d551ad4994aa1459e804a79935, type: 3}
+  Hina_Doubtful: {fileID: 394262109, guid: 91ba6f159191be946b2c29910618d195, type: 3}
+  Hina_Surprised: {fileID: -1470215177, guid: d5caaad3a2567444fa963077b1e33ecc, type: 3}
+  Hina_Worried: {fileID: -1315423317, guid: 10f81f3fe760bb54181ee6e14a703a0d, type: 3}
+  Hina_EyesClosed: {fileID: 2135710867, guid: b6bd99ce2ce1a8e47b2888ba77873f01, type: 3}
+  Hina_XD: {fileID: 2020289002, guid: 3c46d0f96b4ece64ba9a7ee5f5e24b8c, type: 3}
+  Hina_Sleepy: {fileID: 17867640, guid: cbdc536c4b50cb449a4f6f0ffa1bc9ac, type: 3}
+  Hina_Hi: {fileID: 21300000, guid: 0ef152f4ff0c8c6469de819fb292ddb7, type: 3}
+  Hina_HomeNormal: {fileID: 21300000, guid: 60edb2389642d3147a16e79bd8740498, type: 3}
+  Hina_HomeHappy: {fileID: 21300000, guid: 493e3dd20c4828547963b1aa6c36d4ae, type: 3}
+  Hina_HomeMad: {fileID: 21300000, guid: 55740ff28688b3241aa3414f397e0c22, type: 3}
+  Hina_HomeCry: {fileID: 21300000, guid: d05aee7255d20a9418aa1e5780f5a130, type: 3}
+  Hina_HomeConfident: {fileID: 21300000, guid: 7cdd4bbe1569eaf47b22098c47e9fad8, type: 3}
+  Hina_HomeDoubtful: {fileID: 21300000, guid: 8f6e81db7992e2c4ea38da84794ff7f6, type: 3}
+  Hina_HomeSurprised: {fileID: 21300000, guid: 493e3dd20c4828547963b1aa6c36d4ae, type: 3}
+  Hina_HomeWorried: {fileID: 21300000, guid: 7ab91bf04bbdd9845b9d199cc067c179, type: 3}
+  Hina_HomeEyesClosed: {fileID: 21300000, guid: beba8441de002b34ca7bde2b67884ef0, type: 3}
+  Hina_HomeXD: {fileID: 21300000, guid: 31e53ccafbb8b7a40b29df5ea09c539f, type: 3}
+  Hina_HomeSleepy: {fileID: 21300000, guid: 9242c7f51cb64fc438eeec084e75d9e2, type: 3}
+  Hina_HomeHi: {fileID: 21300000, guid: 0ef152f4ff0c8c6469de819fb292ddb7, type: 3}
+  Kaoru_Normal: {fileID: -1552521566, guid: 830f9207dabc7de49968726e56e1c457, type: 3}
+  Kaoru_Happy: {fileID: -1940983472, guid: 58be87a0b2bc85545a96baf416c8c758, type: 3}
+  Kaoru_Disgusted: {fileID: 2076845975, guid: 7c2125b7e3d974140946ed469ef1de93, type: 3}
+  Kaoru_Angry: {fileID: 1633635750, guid: 0b9199c69a3b6ee4299a6aa54eacc161, type: 3}
+  Kaoru_Confident: {fileID: 1805245573, guid: 390a6ce90f842ac4c917ae2494d4a950, type: 3}
+  Kaoru_Doubtful: {fileID: 2099009668, guid: 7cb0b4d13df04ce4fa48aff12fc62cc9, type: 3}
+  Kaoru_MadCry: {fileID: 1013965469, guid: 051205f769641cb428a8f8205a24a9f8, type: 3}
+  Kaoru_EyesClosed: {fileID: -1863504537, guid: 798a0a64888efbe478eb4e17e227c375, type: 3}
+  Kaoru_ForcedSmile: {fileID: -1246065486, guid: a525acf181335a049902efe1ce8edf84, type: 3}
+  CG1: {fileID: -1183910173, guid: 3e139b315110fb34a9a0be5e7c5c1384, type: 3}
+  CG2: {fileID: -837664923, guid: a521545d92637e248ba69ba8c335802a, type: 3}
+  CG_Kaoru_Before_BE: {fileID: 929760178, guid: 3937d6e80043b474b835651943d73f8f, type: 3}
+  CG_HinaChangeWeather: {fileID: 21300000, guid: 24f9ac968874135498ab35f69472ef11, type: 3}
+  CG_OnBedHina_Morning_Happy: {fileID: -2125440960, guid: 055ed2abc3db9984f873428e3f0e88bc, type: 3}
+  CG_OnBedHina_Morning_Angry: {fileID: -2125440960, guid: 3219e80a0550969449f28fe0ae6037e5, type: 3}
+  CG_OnBedHina_Morning_Sleep: {fileID: -1192377062, guid: 3f49784846ba39c479840c3231aeb83e, type: 3}
+  CG_OnBedHina_Night_Happy: {fileID: -1672233433, guid: 61e16c078ed83464588ec74c22ca23d7, type: 3}
+  CG_OnBedHina_Night_Angry: {fileID: 242273765, guid: 554592e7a8e4b1440ae88c9cddf07cc2, type: 3}
+  CG_OnBedHina_Night_Sleep: {fileID: -1062035424, guid: 3af422ab0551d0e4a9e4d9880c646192, type: 3}
+  BGI_Home_Sunny: {fileID: -314390721, guid: 63c7b35643923ea43b044161128fd9ec, type: 3}
+  BGI_Home_Cloud: {fileID: -100671600, guid: 3b9673533bffc634f8ac67089e3601ef, type: 3}
+  BGI_Home_Rain: {fileID: 1873400828, guid: daad63f2cca85e04e8e8178dead081ae, type: 3}
+  BGI_Home_RainWindows: {fileID: 923766170, guid: daad63f2cca85e04e8e8178dead081ae, type: 3}
+  BGI_Home_Night_LightOff: {fileID: -1999371121, guid: 899b7122c6ad92d41bb25ae22f84d2fb, type: 3}
+  BGI_Home_Night_LightOn: {fileID: -737273550, guid: c872f9a92d6b12d4f93c04f5cd21343c, type: 3}
+  BGI_KaoruHome: {fileID: 1409025546, guid: 05b938b9c67fcf94db198784857097f6, type: 3}
+  BGI_SchoolRoad: {fileID: -191410179, guid: f6e52b7334c5120419e54b24d017e0f0, type: 3}
+  BGI_Class: {fileID: -1975910234, guid: bbf49aba5cc8646498c9784b2287a477, type: 3}
+  BGI_Class_Rain: {fileID: -167334939, guid: afce27b80928b4d498566be9c10103fb, type: 3}
+  BGI_Class_Cloud: {fileID: 600941346, guid: 65513393a535a2b4db7963d2f591d149, type: 3}
+  BGI_Class_Night: {fileID: -543661941, guid: 5496f69d7834f0045b476e3890399eab, type: 3}
+  BGI_WorkPlace: {fileID: -100671600, guid: a72cc3c902dfa3f4d97107b8cce30a33, type: 3}
+  BGI_ShopingStreet: {fileID: 240266506, guid: 384cfb2185b5b6c4db0cd50be20954b0, type: 3}
+  BGI_NightMarket: {fileID: -1961710045, guid: 233e8e96df55e0f47b681b82bebbd77f, type: 3}
+  BGI_ConvenienceStore_Outside: {fileID: 188751045, guid: 2fddb2a040de6374db1a5ddc4b4e8fcc, type: 3}
+  BGI_ConvenienceStore_Inside: {fileID: 1409025546, guid: 05b938b9c67fcf94db198784857097f6, type: 3}
+  BGI_Alley: {fileID: -1563771185, guid: cc8e604f8c6252045b0fd0804acf7129, type: 3}
+  BGI_Sky: {fileID: 226257988, guid: f09dc81b0c3f2cf48b999dffa7d24ac2, type: 3}
+  BGI_OutDoor_Rain: {fileID: -191410179, guid: f6e52b7334c5120419e54b24d017e0f0, type: 3}
+  BGI_Tamsui: {fileID: 212873007, guid: 4ce719e626db0bc42858df10e868cee2, type: 3}
+  BGI_Beitou: {fileID: -613376274, guid: 13e82529d826bc74caa63065b6c6009a, type: 3}
+  BGI_TaipeiStation: {fileID: -1174343497, guid: dd1e1de4c1867e6459236c42ad2a826a, type: 3}
+  BGI_Xinyi: {fileID: -206829494, guid: 188b51f8dc128f748a8da006d21fd45d, type: 3}
+  BGI_Yinggge: {fileID: -653122876, guid: f75ab38b5ef07f1468014a7276b9c1a7, type: 3}
+  BGI_Nanliao: {fileID: 1056354259, guid: 1fb2b0aa2adeed645ae4dda58fc49ed4, type: 3}
+  BGI_XiziWan: {fileID: 1409025546, guid: 05b938b9c67fcf94db198784857097f6, type: 3}
+  BGI_Kenting: {fileID: -1567866374, guid: 2b226e53e4fb5e744af25a307d549bbf, type: 3}
+  Icon_Time_Morning: {fileID: -1701229214, guid: a0f27e0983c7f934898f0e2b5c4afa57, type: 3}
+  Icon_Time_Noon: {fileID: -130891695, guid: 0235c2753391134458a3529dafadf63e, type: 3}
+  Icon_Time_Afternoon: {fileID: -573315213, guid: d19e71f9dbcc547488138567bed1a566, type: 3}
+  Icon_Time_Dinner: {fileID: -979269189, guid: c4f79cbb124bd9646a7e100e9c8f9c32, type: 3}
+  Icon_Time_Night: {fileID: -979269189, guid: c4f79cbb124bd9646a7e100e9c8f9c32, type: 3}
+  Icon_Time_Midnight: {fileID: 1409025546, guid: 05b938b9c67fcf94db198784857097f6, type: 3}
+  Icon_Option_Breakfast: {fileID: -1747282128, guid: eefc7b3f474822a4e81199b511922ee9, type: 3}
+  Icon_Option_SleepMore: {fileID: 1479542497, guid: 3ee87470b805c484cbf1a211355eb2d1, type: 3}
+  Icon_Option_PlayWithHina: {fileID: -1099624001, guid: 9d00035db9e58ac48b36b170ae28f63c, type: 3}
+  Icon_Option_HinaPray: {fileID: -1616497373, guid: c0a04f8e0f7d55545a74f434782ba844, type: 3}
+  Icon_Option_GoToSchool: {fileID: -784697591, guid: 95aba2a0710ea4a4098b16eade5c56c6, type: 3}
+  Icon_Option_Chat: {fileID: 1409025546, guid: 05b938b9c67fcf94db198784857097f6, type: 3}
+  Icon_Weather_Sunny: {fileID: 21300000, guid: 7ce59b1d12059e743b76bd6ee60d3930, type: 3}
+  Icon_Weather_Cloud: {fileID: 21300000, guid: c6eb8c034af5582469a943795269767f, type: 3}
+  Icon_Weather_Rain: {fileID: 21300000, guid: 40bbd6d6ee2dff649acdcafc937e5b96, type: 3}
+  Icon_Weather_Typhon: {fileID: 469199671, guid: 73d5fd33049df8a418e7791fcd84d957, type: 3}
+  Icon_Weather_DefultIcon: {fileID: 1409025546, guid: 05b938b9c67fcf94db198784857097f6, type: 3}

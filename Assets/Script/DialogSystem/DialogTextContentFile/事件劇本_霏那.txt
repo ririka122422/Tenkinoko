@@ -1,0 +1,231 @@
+
+{事件：改變天氣_失敗相同天氣}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / Show
+BGI / SetImg / BGI_PlayerLocation
+
+[DIALOG]
+OS/
+霏那努力集中精神
+
+[MOVE]
+Hina / SetImg / Hina_EyesClosed
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+......
+
+[MOVE]
+Hina / Hide
+
+[DIALOG]
+OS/
+...
+
+[MOVE]
+BGI / SetImg / CG_HinaChangeWeather
+BGI / Show
+BGI / SetAnime / FadeIn
+Delay / 1
+
+[DIALOG]
+OS/
+似乎甚麼事也沒發生。
+
+[MOVE]
+BGI / SetAnime / FadeOut
+Delay / 1
+BGI / Hide
+
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+好像失敗了...
+
+
+
+
+
+{事件：改變天氣_失敗不同天氣}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / Show
+BGI / SetImg / BGI_PlayerLocation
+
+[DIALOG]
+OS/
+霏那努力集中精神
+
+[MOVE]
+Hina / SetImg / Hina_EyesClosed
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+......
+
+[MOVE]
+Hina / Hide
+
+[DIALOG]
+OS/
+...
+
+[MOVE]
+BGI / SetImg / CG_HinaChangeWeather
+BGI / Show
+BGI / SetAnime / FadeIn
+Delay / 1
+
+[DIALOG]
+OS/
+天氣改變了！
+
+[DIALOG]
+OS/
+不過...
+
+[DIALOG]
+OS/
+好像...跟預想的不一樣？
+
+[MOVE]
+BGI / SetAnime / FadeOut
+Delay / 1
+BGI / Hide
+
+[MOVE]
+Hina / SetImg / Hina_Worried
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+好像失敗了...
+
+
+
+
+
+
+
+{事件：改變天氣_成功}
+[MOVE]
+Hina / Hide
+Kaoru / Hide
+BGI / Show
+BGI / SetImg / BGI_PlayerLocation
+
+[DIALOG]
+OS/
+霏那努力集中精神
+
+[MOVE]
+Hina / SetImg / Hina_EyesClosed
+Hina / SetPos / 5
+Hina / Show
+Hina / SetAnime / Jump1
+
+[DIALOG]
+霏那/
+......
+
+[MOVE]
+Hina / Hide
+
+[DIALOG]
+OS/
+...
+
+[MOVE]
+BGI / SetImg / CG_HinaChangeWeather
+BGI / Show
+BGI / SetAnime / FadeIn
+Delay / 1
+
+[DIALOG]
+OS/
+天氣改變了！
+
+[MOVE]
+BGI / SetAnime / FadeOut
+Delay / 1
+BGI / Hide
+
+
+[MOVE]
+Hina / SetImg / Hina_Happy
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+好耶！成功了！
+
+
+
+
+{事件：提醒淹水普通}
+[MOVE]
+Kaoru / Hide
+BGI / Hide
+BGI_Transparent
+Hina / SetImg / Hina_Worried
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+哇，城市的含水量也太高了......
+
+[DIALOG]
+OS/
+最近淹水的情況日益嚴重，整座台北市都快要泡在水裡了......
+
+[DIALOG]
+OS/
+彷彿世界末日快到了。
+
+
+
+
+
+
+
+{事件：提醒淹水嚴重}
+[MOVE]
+Kaoru / Hide
+BGI / Hide
+BGI_Transparent
+Hina / SetImg / Hina_Worried
+Hina / SetPos / 5
+Hina / Show
+
+[DIALOG]
+霏那/
+嗚哇！怎麼辦！台北要被淹沒了！！！
+
+[DIALOG]
+*男主*/
+你倒是給我好好控制天氣啊！
+
+[DIALOG]
+OS/
+...
+
+[DIALOG]
+OS/
+世界...就快要滅亡了......

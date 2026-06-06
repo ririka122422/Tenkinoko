@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c23cfb97ccbb4bf4782844daaf299e94, type: 3}
+  m_Name: DrinkStoreThemePack
+  m_EditorClassIdentifier: Assembly-CSharp::ShopThemePackSO
+  ShopIcon: {fileID: -419331564, guid: 32f1f91481d766d4991abba5de5d860e, type: 3}
+  Panel_BGI: {fileID: 561024611, guid: 98890fd6c8a3abd41a354db1facc0b54, type: 3}
+  Panel_TitleLogo: {fileID: 21300000, guid: 406179aadb44c324284f2b3323698e4a, type: 3}
+  Arrow: {fileID: -712450777, guid: e4099412e11fab24c91d5111c03a9d68, type: 3}
+  Image_Up_Left: {fileID: 21300000, guid: 406179aadb44c324284f2b3323698e4a, type: 3}
+  Image_Up_Right: {fileID: 21300000, guid: 406179aadb44c324284f2b3323698e4a, type: 3}
+  Image_Down_Left: {fileID: 21300000, guid: 406179aadb44c324284f2b3323698e4a, type: 3}
+  Image_Down_Right: {fileID: 21300000, guid: 406179aadb44c324284f2b3323698e4a, type: 3}
